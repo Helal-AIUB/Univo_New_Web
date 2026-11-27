@@ -26,12 +26,14 @@ export function EventsView() {
     <>
       <PageHero eyebrow={e.hero.eyebrow} title={e.hero.title} text={e.hero.text}>
         <ul className="flex flex-wrap gap-2.5 text-sm font-bold">
-          <li>
-            <a href="#upcoming" className="inline-flex items-center gap-2 rounded-full bg-lime px-4 py-2 text-plum-950 transition hover:bg-lime-soft">
-              <CalendarClock size={16} aria-hidden="true" />
-              {toLocalDigits(upcoming.length, lang)} {e.upcomingTitle}
-            </a>
-          </li>
+          {upcoming.length > 0 && (
+            <li>
+              <a href="#upcoming" className="inline-flex items-center gap-2 rounded-full bg-lime px-4 py-2 text-plum-950 transition hover:bg-lime-soft">
+                <CalendarClock size={16} aria-hidden="true" />
+                {toLocalDigits(upcoming.length, lang)} {e.upcomingTitle}
+              </a>
+            </li>
+          )}
           {past.length > 0 && (
             <li>
               <a href="#past" className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 transition hover:bg-white/20">

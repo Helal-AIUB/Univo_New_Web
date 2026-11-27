@@ -2,16 +2,16 @@
 
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { useReducedMotion } from "@/components/motion/useReducedMotion";
+import { useCalmMotion } from "@/components/motion/useReducedMotion";
 import { Rings } from "@/components/ui/Decor";
 
 /** Two endless bands of words drifting in opposite directions, tilted, nudged by scroll. */
 export function Marquee({ items }: { items: string[] }) {
   const ref = useRef<HTMLDivElement>(null);
-  const reduce = useReducedMotion();
+  const calm = useCalmMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
-  const shiftA = useTransform(scrollYProgress, [0, 1], reduce ? ["0%", "0%"] : ["4%", "-8%"]);
-  const shiftB = useTransform(scrollYProgress, [0, 1], reduce ? ["0%", "0%"] : ["-8%", "4%"]);
+  const shiftA = useTransform(scrollYProgress, [0, 1], calm ? ["0%", "0%"] : ["4%", "-8%"]);
+  const shiftB = useTransform(scrollYProgress, [0, 1], calm ? ["0%", "0%"] : ["-8%", "4%"]);
 
   const row = (hidden: boolean, reverse = false) => (
     <div className={`marquee-track ${reverse ? "marquee-reverse" : ""}`} aria-hidden={hidden || undefined}>

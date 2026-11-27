@@ -10,11 +10,12 @@ import { Footer } from "@/components/layout/Footer";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { BackToTop, CursorFollower, ScrollProgress } from "@/components/motion/Effects";
 
-/* Typography: expressive display + friendly body (English); Anek Bangla + Hind Siliguri (Bangla) */
+/* Typography: expressive display + friendly body (English); Anek Bangla + Hind Siliguri (Bangla).
+   Bangla fonts are not preloaded: the browser fetches only the weights a visitor actually sees. */
 const display = Bricolage_Grotesque({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-bricolage", display: "swap" });
 const body = DM_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-dmsans", display: "swap" });
-const banglaDisplay = Anek_Bangla({ subsets: ["bengali", "latin"], weight: ["500", "600", "700", "800"], variable: "--font-anek", display: "swap" });
-const bangla = Hind_Siliguri({ subsets: ["bengali", "latin"], weight: ["400", "500", "600", "700"], variable: "--font-hind", display: "swap" });
+const banglaDisplay = Anek_Bangla({ subsets: ["bengali", "latin"], weight: ["500", "600", "700", "800"], variable: "--font-anek", display: "swap", preload: false });
+const bangla = Hind_Siliguri({ subsets: ["bengali", "latin"], weight: ["400", "500", "600", "700"], variable: "--font-hind", display: "swap", preload: false });
 
 const en = localize(site, "en");
 
@@ -61,6 +62,12 @@ export const viewport: Viewport = {
  */
 const REVEAL_SCRIPT = `(function(){var d=document,h=d.documentElement;if(!("IntersectionObserver" in window))return;h.setAttribute("data-js","");var show=function(el){if(el.hasAttribute("data-in"))return;el.setAttribute("data-in","");setTimeout(function(){el.setAttribute("data-done","")},1700)};var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting||e.boundingClientRect.top<0){show(e.target);io.unobserve(e.target)}})},{rootMargin:"0px 0px -4% 0px"});window.__reveal=function(el){if(!el.hasAttribute("data-in"))io.observe(el)};var scan=function(){d.querySelectorAll("[data-reveal]:not([data-in])").forEach(window.__reveal)};d.addEventListener("DOMContentLoaded",scan);window.addEventListener("load",scan);setTimeout(scan,3000)})();`;
 
+/**
+ * Visitors who chose Bangla: start downloading the Bangla fonts at once, so they
+ * are ready when the text switches and the page doesn't jump.
+ */
+const BANGLA_FONT_SCRIPT = `try{if(localStorage.getItem("univo-lang")==="bn"){var s=getComputedStyle(document.documentElement);[["--font-hind",[400,500,600,700]],["--font-anek",[700,800]]].forEach(function(f){var n=s.getPropertyValue(f[0]);n&&f[1].forEach(function(w){document.fonts.load(w+" 16px "+n,"\\u0985")})})}}catch(e){}`;
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "NGO",
@@ -86,12 +93,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     >
       <body id="top">
         <script dangerouslySetInnerHTML={{ __html: REVEAL_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: BANGLA_FONT_SCRIPT }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <LanguageProvider>
           <MotionProvider>
-            <a href="#main" className="skip-link">
-              Skip to content
-            </a>
             <SmoothScroll />
             <ScrollProgress />
             <CursorFollower />

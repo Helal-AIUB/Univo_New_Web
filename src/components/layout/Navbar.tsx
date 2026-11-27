@@ -66,9 +66,12 @@ export function Navbar() {
 
   return (
     <>
+      <a href="#main" className="skip-link">
+        {ui.skip}
+      </a>
       <header className="nav-shell" data-scrolled={scrolled} data-hidden={hidden && !open}>
         <div className="container-x flex items-center justify-between gap-6">
-          <Logo priority className="h-7 w-auto min-[400px]:h-8 sm:h-9" />
+          <Logo eager className="h-7 w-auto min-[400px]:h-8 sm:h-9" />
 
           <nav aria-label="Main" className="hidden xl:block">
             <ul className="nav-pill flex items-center gap-1">

@@ -8,11 +8,11 @@ import { useContent } from "@/components/providers/LanguageProvider";
 export function Logo({
   onDark = false,
   className = "h-9 w-auto",
-  priority = false,
+  eager = false,
 }: {
   onDark?: boolean;
   className?: string;
-  priority?: boolean;
+  eager?: boolean;
 }) {
   const s = useContent(site);
   return (
@@ -22,7 +22,7 @@ export function Logo({
         alt={s.logo.alt}
         width={s.logo.width}
         height={s.logo.height}
-        priority={priority}
+        loading={eager ? "eager" : "lazy"}
         sizes="160px"
         className={`logo-img ${onDark ? "logo-on-dark" : ""} ${className}`}
       />

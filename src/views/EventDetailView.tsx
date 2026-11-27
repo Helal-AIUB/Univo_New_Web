@@ -20,10 +20,10 @@ import {
   Users,
   Wallet,
 } from "lucide-react";
-import { embeddableFormUrl, events, registrationState, site, socialUrl, type EventL } from "@/lib/content";
+import { embeddableFormUrl, events, hasKnownDate, registrationState, site, socialUrl, type EventL } from "@/lib/content";
 import { formatDateRange, toLocalDigits } from "@/lib/i18n";
 import { useContent, useLanguage, useUI } from "@/components/providers/LanguageProvider";
-import { Reveal, WordsReveal } from "@/components/ui/Reveal";
+import { Reveal, WordsEnter, WordsReveal } from "@/components/ui/Reveal";
 import { GradientMesh, Leaves, Rings } from "@/components/ui/Decor";
 import { Gallery } from "@/components/gallery/Gallery";
 import { EventCard, RegistrationTag } from "@/components/cards/EventCard";
@@ -83,7 +83,7 @@ export function EventDetailView({ slug }: { slug: string }) {
   const mapUrl = e.mapQuery || e.location ? `https://www.google.com/maps/search/?api=1&query=${enc(e.mapQuery || e.location)}` : "";
   const facebook = socialUrl("facebook");
   const others = all.items.filter((o) => o.slug !== slug).slice(0, 3);
-  const dateText = formatDateRange(e.date, e.endDate, lang);
+  const dateText = hasKnownDate(e) ? formatDateRange(e.date, e.endDate, lang) : "";
 
   const facts = [
     { Icon: CalendarDays, label: L.when, value: dateText },
@@ -113,18 +113,20 @@ export function EventDetailView({ slug }: { slug: string }) {
               {e.category && <span className="eyebrow">{e.category}</span>}
               {upcoming ? <RegistrationTag event={e} /> : <span className="tag tag-dark">{L.completed}</span>}
             </div>
-            <WordsReveal key={e.title} as="h1" text={e.title} className="h1" />
+            <WordsEnter key={e.title} text={e.title} className="h1" />
             {e.summary && (
-              <p className="lead text-soft enter-up mt-6" style={{ "--d": "0.25s" } as React.CSSProperties}>
+              <p className="lead text-soft enter-slide mt-6" style={{ "--d": "0.1s" } as React.CSSProperties}>
                 {e.summary}
               </p>
             )}
 
             <ul className="enter-up mt-7 flex flex-col gap-2.5 font-semibold sm:flex-row sm:flex-wrap sm:gap-x-7" style={{ "--d": "0.32s" } as React.CSSProperties}>
-              <li className="flex items-center gap-2.5">
-                <CalendarDays size={18} className="shrink-0 text-lime" aria-hidden="true" />
-                {dateText}
-              </li>
+              {dateText && (
+                <li className="flex items-center gap-2.5">
+                  <CalendarDays size={18} className="shrink-0 text-lime" aria-hidden="true" />
+                  {dateText}
+                </li>
+              )}
               {e.time && (
                 <li className="flex items-center gap-2.5">
                   <Clock size={18} className="shrink-0 text-lime" aria-hidden="true" />
@@ -169,7 +171,8 @@ export function EventDetailView({ slug }: { slug: string }) {
                   alt={e.image.alt}
                   width={e.image.width}
                   height={e.image.height}
-                  priority
+                  loading="eager"
+                  fetchPriority="high"
                   sizes="(min-width: 1024px) 28rem, 90vw"
                   className="h-auto max-h-[34rem] w-full object-cover"
                   style={{ objectPosition: e.image.focus }}

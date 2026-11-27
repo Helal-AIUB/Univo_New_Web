@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, CalendarDays, MapPin, Ticket } from "lucide-react";
-import { events, registrationState, type EventL } from "@/lib/content";
+import { events, hasKnownDate, registrationState, type EventL } from "@/lib/content";
 import { formatDateRange, parseDate, toLocalDigits } from "@/lib/i18n";
 import { useContent, useLanguage, useUI } from "@/components/providers/LanguageProvider";
 import { Tilt } from "@/components/motion/Effects";
@@ -49,10 +49,11 @@ export function EventCard({ event }: { event: EventL }) {
   const L = useContent(events.labels);
   const upcoming = event.status === "upcoming";
   const canRegister = registrationState(event) === "open";
+  const dateText = hasKnownDate(event) ? formatDateRange(event.date, event.endDate, lang) : "";
 
   return (
     <Tilt className="group h-full rounded-[var(--radius-card)]" max={5}>
-      <Link href={`/events/${event.slug}`} className="card card-hover flex h-full flex-col" aria-label={`${event.title} — ${formatDateRange(event.date, event.endDate, lang)}`}>
+      <Link href={`/events/${event.slug}`} className="card card-hover flex h-full flex-col" aria-label={dateText ? `${event.title} — ${dateText}` : event.title}>
         <div className="card-media aspect-[4/3]">
           <Image
             src={event.image.src}
@@ -62,9 +63,11 @@ export function EventCard({ event }: { event: EventL }) {
             className="img-cover"
             style={{ objectPosition: event.image.focus }}
           />
-          <div className="absolute left-4 top-4">
-            <DateBadge date={event.date} />
-          </div>
+          {dateText && (
+            <div className="absolute left-4 top-4">
+              <DateBadge date={event.date} />
+            </div>
+          )}
           <span className={`tag absolute right-4 top-4 ${upcoming ? "tag-live" : "tag-dark"}`}>
             {upcoming && <span className="status-dot" aria-hidden="true" />}
             {upcoming ? ui.upcoming : ui.past}
@@ -75,13 +78,15 @@ export function EventCard({ event }: { event: EventL }) {
           <h3 className="h3 transition-colors group-hover:text-plum-500">{event.title}</h3>
           {event.summary && <p className="text-soft">{event.summary}</p>}
           <ul className="text-soft mt-auto space-y-1.5 pt-2 text-sm font-medium">
-            <li className="flex items-center gap-2">
-              <CalendarDays size={15} className="shrink-0" aria-hidden="true" />
-              <span>
-                {formatDateRange(event.date, event.endDate, lang)}
-                {event.time ? ` · ${event.time}` : ""}
-              </span>
-            </li>
+            {dateText && (
+              <li className="flex items-center gap-2">
+                <CalendarDays size={15} className="shrink-0" aria-hidden="true" />
+                <span>
+                  {dateText}
+                  {event.time ? ` · ${event.time}` : ""}
+                </span>
+              </li>
+            )}
             {event.location && (
               <li className="flex items-center gap-2">
                 <MapPin size={15} className="shrink-0" aria-hidden="true" />

@@ -29,21 +29,11 @@ export function Rings({
   spin?: boolean;
 }) {
   return (
-    <svg viewBox="0 0 200 200" className={className} aria-hidden="true" focusable="false">
-      <g className={spin ? "rings-spin" : undefined} style={{ transformBox: "fill-box" }}>
-        {RING_PATHS.map((d, i) => (
-          <path
-            key={i}
-            d={d}
-            fill="none"
-            stroke={stroke}
-            strokeWidth={strokeWidth}
-            strokeLinecap="round"
-            className="rings-breathe"
-            style={{ animationDelay: `${i * -1.4}s`, transformBox: "fill-box" }}
-          />
-        ))}
-      </g>
+    // The whole <svg> spins (one GPU layer). Animating shapes inside it repaints every frame.
+    <svg viewBox="0 0 200 200" className={`${spin ? "rings-spin" : ""} ${className}`} aria-hidden="true" focusable="false">
+      {RING_PATHS.map((d, i) => (
+        <path key={i} d={d} fill="none" stroke={stroke} strokeWidth={strokeWidth} strokeLinecap="round" />
+      ))}
     </svg>
   );
 }

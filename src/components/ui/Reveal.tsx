@@ -53,6 +53,28 @@ export function Reveal({ children, delay = 0, y = 32, x = 0, scale = 1, as = "di
   );
 }
 
+/**
+ * Same word-by-word rise for the headline at the top of a page, in pure CSS:
+ * it starts on first paint instead of waiting to be scrolled into view.
+ */
+export function WordsEnter({ text, className }: { text: string; className?: string }) {
+  const words = text.split(" ");
+  return (
+    <h1 className={className} aria-label={text}>
+      {words.map((w, i) => (
+        <Fragment key={i}>
+          <span className="word-mask inline-block overflow-hidden pb-[0.08em] align-bottom" aria-hidden="true">
+            <span className="enter-line inline-block" style={{ "--d": `${i * 0.045}s` } as CSSProperties}>
+              {w}
+            </span>
+          </span>
+          {i < words.length - 1 ? " " : null}
+        </Fragment>
+      ))}
+    </h1>
+  );
+}
+
 /** Splits a headline into words that rise in one after another. */
 export function WordsReveal({
   text,

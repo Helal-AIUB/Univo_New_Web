@@ -108,6 +108,9 @@ export const events = {
 };
 export const eventSlugs = () => events.items.map((e) => e.slug);
 
+/** A finished event with no date yet shows no date at all (never "coming soon"). */
+export const hasKnownDate = (e: { status: string; date: string }) => e.status === "upcoming" || e.date !== "TBC";
+
 /** Registration state shown on cards and pages. */
 export function registrationState(e: { status: string; registration: { open: boolean; formUrl: string } }): "open" | "soon" | "closed" | "none" {
   if (e.status !== "upcoming") return "none";

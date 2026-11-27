@@ -156,7 +156,7 @@ export function Gallery({ items, filters }: { items: GalleryPhoto[]; filters?: {
                   height={current.height}
                   sizes="90vw"
                   className="pointer-events-none max-h-[78vh] w-auto select-none rounded-2xl object-contain shadow-2xl"
-                  priority
+                  loading="eager"
                 />
                 <figcaption className="mt-4 text-center font-semibold text-white">
                   {current.caption ?? current.alt}

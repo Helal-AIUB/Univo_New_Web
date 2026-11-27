@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useSyncExternalStore } from "react";
+import { createContext, useCallback, useContext, useEffect, useSyncExternalStore } from "react";
 import { localize, type Lang, type Localized } from "@/lib/i18n";
 import { ui as uiRaw } from "@/lib/content";
 
@@ -53,10 +53,20 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
 export const useLanguage = () => useContext(LanguageContext);
 
+/* Many components read the same data: translate each object once per language, then reuse it. */
+const cache: Record<Lang, WeakMap<object, unknown>> = { en: new WeakMap(), bn: new WeakMap() };
+
+function localizeOnce<T>(data: T, lang: Lang): Localized<T> {
+  const key = data as object;
+  let hit = cache[lang].get(key);
+  if (hit === undefined) cache[lang].set(key, (hit = localize(data, lang)));
+  return hit as Localized<T>;
+}
+
 /** Returns `data` with every { en, bn } pair resolved to the active language. */
 export function useContent<T>(data: T): Localized<T> {
   const { lang } = useLanguage();
-  return useMemo(() => localize(data, lang), [data, lang]);
+  return localizeOnce(data, lang);
 }
 
 /** Shorthand for the shared interface words in data/ui.json. */

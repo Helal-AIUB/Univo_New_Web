@@ -90,8 +90,8 @@ export function DonateView() {
                     {b.rows.map((r) => (
                       <div key={r.label} className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-b border-white/10 pb-3">
                         <dt className="text-sm font-semibold text-cream/70">{r.label}</dt>
-                        <dd className="flex items-center gap-3 font-bold">
-                          <span className={r.label === b.rows[2]?.label ? "font-mono tracking-wider" : ""}>{r.value}</span>
+                        <dd className="flex flex-wrap items-center gap-3 font-bold">
+                          <span className={r.label === b.rows[2]?.label ? "whitespace-nowrap font-mono tracking-wide sm:tracking-wider" : ""}>{r.value}</span>
                           {r.copy && <CopyButton value={r.value} label={ui.copy} copiedLabel={ui.copied} className="copy-btn-dark" />}
                         </dd>
                       </div>
@@ -113,7 +113,7 @@ export function DonateView() {
             {w.areas.filter((a) => a.featured && a.image.src).map((a, i) => (
               <Reveal key={a.id} delay={i * 0.12} y={60}>
                 <Link href={`/our-work#${a.id}`} className="group relative block aspect-[3/4] overflow-hidden rounded-[var(--radius-card)]">
-                  <Image src={a.image.src} alt={a.image.alt} fill sizes="(min-width: 768px) 33vw, 100vw" className="img-cover transition-transform duration-[1.2s] group-hover:scale-110" />
+                  <Image src={a.image.src} alt={a.image.alt} fill sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="img-cover transition-transform duration-[1.2s] group-hover:scale-110" />
                   <div className="absolute inset-0 bg-gradient-to-t from-forest-900 via-forest-900/40 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-7">
                     <span className={`icon-bubble tone-${a.accent} mb-5 transition-transform duration-500 group-hover:-rotate-12`}>

@@ -3,10 +3,10 @@
 import Image from "next/image";
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { useReducedMotion } from "@/components/motion/useReducedMotion";
+import { useCalmMotion } from "@/components/motion/useReducedMotion";
 import type { ImageData } from "@/lib/content";
 import { GradientMesh, Leaves, Rings } from "./Decor";
-import { Reveal, WordsReveal } from "./Reveal";
+import { WordsEnter } from "./Reveal";
 import { Tilt } from "@/components/motion/Effects";
 
 /** Dark hero banner at the top of every inner page, with drifting light and parallax. */
@@ -24,11 +24,11 @@ export function PageHero({
   children?: React.ReactNode;
 }) {
   const ref = useRef<HTMLElement>(null);
-  const reduce = useReducedMotion();
+  const calm = useCalmMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
-  const y = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [0, 90]);
-  const rot = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [0, 60]);
-  const fade = useTransform(scrollYProgress, [0, 0.9], [1, reduce ? 1 : 0.3]);
+  const y = useTransform(scrollYProgress, [0, 1], calm ? [0, 0] : [0, 90]);
+  const rot = useTransform(scrollYProgress, [0, 1], calm ? [0, 0] : [0, 60]);
+  const fade = useTransform(scrollYProgress, [0, 0.9], [1, calm ? 1 : 0.3]);
 
   return (
     <section
@@ -41,31 +41,33 @@ export function PageHero({
       </motion.div>
       <Leaves count={5} />
       <motion.div style={{ y, opacity: fade }} className="container-x relative grid items-center gap-12 lg:grid-cols-[1.3fr_1fr]">
+        {/* Above the fold: pure-CSS entrances, so the text paints without waiting for JavaScript. */}
         <div>
-          <Reveal y={12}>
+          <div className="enter-slide">
             <p className="eyebrow mb-6">{eyebrow}</p>
-          </Reveal>
-          <WordsReveal key={title} as="h1" text={title} className="h1 max-w-4xl" />
+          </div>
+          <WordsEnter key={title} text={title} className="h1 max-w-4xl" />
           {text && (
-            <Reveal delay={0.25} y={16}>
-              <p className="lead text-soft mt-6">{text}</p>
-            </Reveal>
+            <p className="lead text-soft enter-slide mt-6" style={{ "--d": "0.1s" } as React.CSSProperties}>
+              {text}
+            </p>
           )}
           {children && (
-            <Reveal delay={0.35} y={16}>
-              <div className="mt-8">{children}</div>
-            </Reveal>
+            <div className="enter-up mt-8" style={{ "--d": "0.2s" } as React.CSSProperties}>
+              {children}
+            </div>
           )}
         </div>
         {image && (
-          <Reveal delay={0.2} scale={0.85} y={0} className="relative mx-auto hidden w-full max-w-sm lg:block">
+          <div className="enter-pop relative mx-auto hidden w-full max-w-sm lg:block">
             <div className="hero-halo" aria-hidden="true" />
             <Tilt className="group rounded-full" max={10}>
               <div className="float-slow relative aspect-square overflow-hidden shape-blob shadow-2xl ring-4 ring-lime/80">
-                <Image src={image.src} alt={image.alt} fill sizes="400px" className="img-cover" priority />
+                {/* Hidden below 1024px, so it stays lazy: phones never download it. */}
+                <Image src={image.src} alt={image.alt} fill sizes="400px" className="img-cover" />
               </div>
             </Tilt>
-          </Reveal>
+          </div>
         )}
       </motion.div>
     </section>

@@ -36,5 +36,8 @@
   "call": { "en": "Call us", "bn": "কল করুন" },
   "explore": { "en": "Explore", "bn": "ঘুরে দেখুন" },
   "share": { "en": "Share", "bn": "শেয়ার" },
-  "linkCopied": { "en": "Link copied!", "bn": "লিংক কপি হয়েছে!" }
+  "linkCopied": { "en": "Link copied!", "bn": "লিংক কপি হয়েছে!" },
+  "crashTitle": { "en": "Something went wrong.", "bn": "কিছু একটা সমস্যা হয়েছে।" },
+  "crashText": { "en": "This page could not load properly. Please try again.", "bn": "পাতাটি ঠিকমতো লোড হয়নি। আবার চেষ্টা করুন।" },
+  "retry": { "en": "Try again", "bn": "আবার চেষ্টা করুন" }
 }

@@ -8,7 +8,7 @@ import {
   useSpring,
   useTransform,
   type MotionValue } from "framer-motion";
-import { useReducedMotion } from "@/components/motion/useReducedMotion";
+import { useCalmMotion, useFinePointer, useReducedMotion } from "@/components/motion/useReducedMotion";
 import { useReveal } from "@/components/ui/Reveal";
 import { useUI } from "@/components/providers/LanguageProvider";
 import { scrollToTarget } from "@/components/motion/SmoothScroll";
@@ -23,11 +23,20 @@ export function ScrollProgress() {
 }
 
 /* ------------------------------------------------------------------ */
-/* Back-to-top — floating button that appears after a long scroll      */
+/* Back-to-top — floating button that appears after a long scroll.     */
+/* It steps aside once the footer's own bottom bar is on screen.       */
 /* ------------------------------------------------------------------ */
 export function BackToTop() {
   const ui = useUI();
   const [show, setShow] = useState(false);
+  const [atEnd, setAtEnd] = useState(false);
+  useEffect(() => {
+    const end = document.querySelector("[data-footer-end]");
+    if (!end) return;
+    const io = new IntersectionObserver(([entry]) => setAtEnd(entry.isIntersecting));
+    io.observe(end);
+    return () => io.disconnect();
+  }, []);
   useEffect(() => {
     const onScroll = () => setShow(window.scrollY > 900);
     onScroll();
@@ -35,7 +44,7 @@ export function BackToTop() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
   return (
-    <button type="button" className="to-top" data-show={show} tabIndex={show ? 0 : -1} aria-label={ui.backToTop} onClick={() => scrollToTarget(0)}>
+    <button type="button" className="to-top" data-show={show && !atEnd} tabIndex={show && !atEnd ? 0 : -1} aria-label={ui.backToTop} onClick={() => scrollToTarget(0)}>
       <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth={2.5} aria-hidden="true">
         <path d="M12 19V5M5 12l7-7 7 7" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
@@ -130,6 +139,8 @@ export function Magnetic({ children, strength = 0.35, className = "" }: { childr
 export function Tilt({ children, className = "", max = 8 }: { children: React.ReactNode; className?: string; max?: number }) {
   const ref = useRef<HTMLDivElement>(null);
   const reduce = useReducedMotion();
+  // Touch screens get a plain box: no 3D layers or glare to paint.
+  const active = useFinePointer() && !reduce;
   const px = useMotionValue(0.5);
   const py = useMotionValue(0.5);
   const rx = useSpring(useTransform(py, [0, 1], [max, -max]), { stiffness: 180, damping: 18 });
@@ -140,7 +151,7 @@ export function Tilt({ children, className = "", max = 8 }: { children: React.Re
   );
 
   const onMove = (e: React.PointerEvent) => {
-    if (reduce || e.pointerType !== "mouse" || !ref.current) return;
+    if (!active || e.pointerType !== "mouse" || !ref.current) return;
     const r = ref.current.getBoundingClientRect();
     px.set((e.clientX - r.left) / r.width);
     py.set((e.clientY - r.top) / r.height);
@@ -153,13 +164,13 @@ export function Tilt({ children, className = "", max = 8 }: { children: React.Re
   return (
     <motion.div
       ref={ref}
-      className={`relative [transform-style:preserve-3d] ${className}`}
-      style={{ rotateX: rx, rotateY: ry, transformPerspective: 1000 }}
+      className={`relative ${active ? "[transform-style:preserve-3d]" : ""} ${className}`}
+      style={active ? { rotateX: rx, rotateY: ry, transformPerspective: 1000 } : undefined}
       onPointerMove={onMove}
       onPointerLeave={reset}
     >
       {children}
-      {!reduce && (
+      {active && (
         <motion.span
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 z-10 rounded-[inherit] opacity-0 transition-opacity duration-300 [.group:hover_&]:opacity-100"
@@ -205,9 +216,9 @@ function FillWord({ children, progress, range }: { children: string; progress: M
 /* ------------------------------------------------------------------ */
 export function Parallax({ children, offset = 60, className = "" }: { children: React.ReactNode; offset?: number; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
-  const reduce = useReducedMotion();
+  const calm = useCalmMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
-  const y = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [offset, -offset]);
+  const y = useTransform(scrollYProgress, [0, 1], calm ? [0, 0] : [offset, -offset]);
   return (
     <div ref={ref} className={className}>
       <motion.div style={{ y }} className="h-full w-full">

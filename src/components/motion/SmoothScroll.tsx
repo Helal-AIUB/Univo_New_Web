@@ -35,12 +35,15 @@ function jumpToTop() {
 
 const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
-/** Buttery inertia scrolling (Lenis). Disabled for reduced-motion users. */
+/**
+ * Buttery inertia scrolling (Lenis) for mouse/trackpad users only. Touch devices
+ * already scroll smoothly, so they skip the per-frame loop; so do reduced-motion users.
+ */
 export function SmoothScroll() {
   const pathname = usePathname();
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!window.matchMedia("(pointer: fine) and (prefers-reduced-motion: no-preference)").matches) return;
     const lenis = new Lenis({ duration: 1.15, smoothWheel: true, anchors: { offset: -80 } });
     instance = lenis;
     let raf = requestAnimationFrame(function loop(time) {

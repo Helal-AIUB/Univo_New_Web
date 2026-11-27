@@ -4,11 +4,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { useReducedMotion } from "@/components/motion/useReducedMotion";
+import { useCalmMotion } from "@/components/motion/useReducedMotion";
 import { ArrowLeft, ArrowUpRight, CalendarDays, MapPin, Sparkles, Tag } from "lucide-react";
 import { campaigns, work } from "@/lib/content";
 import { useContent } from "@/components/providers/LanguageProvider";
-import { Reveal, WordsReveal } from "@/components/ui/Reveal";
+import { Reveal, WordsEnter } from "@/components/ui/Reveal";
 import { GradientMesh, Leaves, Rings } from "@/components/ui/Decor";
 import { Gallery } from "@/components/gallery/Gallery";
 import { CampaignCard } from "@/components/cards/CampaignCard";
@@ -23,10 +23,10 @@ export function CampaignDetailView({ slug }: { slug: string }) {
   const others = all.items.filter((o) => o.slug !== slug).slice(0, 2);
 
   const ref = useRef<HTMLElement>(null);
-  const reduce = useReducedMotion();
+  const calm = useCalmMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
-  const imgY = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [0, 100]);
-  const imgRot = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [0, 6]);
+  const imgY = useTransform(scrollYProgress, [0, 1], calm ? [0, 0] : [0, 100]);
+  const imgRot = useTransform(scrollYProgress, [0, 1], calm ? [0, 0] : [0, 6]);
 
   const facts = [
     { Icon: Tag, label: L.focus, value: catLabel(c.category) },
@@ -43,29 +43,27 @@ export function CampaignDetailView({ slug }: { slug: string }) {
         <Leaves count={4} />
         <div className="container-x relative grid items-center gap-12 lg:grid-cols-[1.2fr_1fr]">
           <div>
-            <Reveal y={10}>
-              <Link href="/campaigns" className="link-arrow mb-8 text-sm text-lime">
-                <ArrowLeft size={16} aria-hidden="true" />
-                {L.back}
-              </Link>
-            </Reveal>
-            <Reveal y={10} delay={0.05}>
+            <Link href="/campaigns" className="link-arrow enter-up mb-8 text-sm text-lime">
+              <ArrowLeft size={16} aria-hidden="true" />
+              {L.back}
+            </Link>
+            <div className="enter-slide">
               <p className="eyebrow mb-5">{c.subtitle}</p>
-            </Reveal>
-            <WordsReveal key={c.title} as="h1" text={c.title} className="h1" />
-            <Reveal delay={0.25}>
-              <p className="lead text-soft mt-6">{c.summary}</p>
-            </Reveal>
+            </div>
+            <WordsEnter key={c.title} text={c.title} className="h1" />
+            <p className="lead text-soft enter-slide mt-6" style={{ "--d": "0.1s" } as React.CSSProperties}>
+              {c.summary}
+            </p>
           </div>
           <motion.div style={{ y: imgY, rotate: imgRot }}>
-            <Reveal scale={0.85} y={0} delay={0.15}>
+            <div className="enter-pop">
               <div className="hero-halo" aria-hidden="true" />
               <Tilt className="group mx-auto w-full max-w-md rounded-t-full" max={8}>
                 <div className="relative aspect-square overflow-hidden shape-arch shadow-2xl ring-4 ring-lime/70">
-                  <Image src={c.cover.src} alt={c.cover.alt} fill priority sizes="(min-width: 1024px) 28rem, 90vw" className="img-cover kenburns" />
+                  <Image src={c.cover.src} alt={c.cover.alt} fill loading="eager" fetchPriority="high" sizes="(min-width: 1024px) 28rem, 90vw" className="img-cover kenburns" />
                 </div>
               </Tilt>
-            </Reveal>
+            </div>
           </motion.div>
         </div>
       </header>

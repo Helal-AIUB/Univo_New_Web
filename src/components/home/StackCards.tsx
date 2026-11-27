@@ -4,11 +4,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
 import { motion, useScroll, useTransform, type MotionValue } from "framer-motion";
-import { useReducedMotion } from "@/components/motion/useReducedMotion";
+import { useMediaQuery } from "@/components/motion/useReducedMotion";
 import { ArrowUpRight, Check } from "lucide-react";
 import { Icon } from "@/components/ui/Icon";
 import { toLocalDigits } from "@/lib/i18n";
 import { useLanguage } from "@/components/providers/LanguageProvider";
+
+/* Cards pin only when the screen is big enough to show a whole card. Keep in step with .stack-slot in globals.css. */
+const PINNED = "(min-width: 768px) and (min-height: 700px) and (prefers-reduced-motion: no-preference)";
 
 type Area = {
   id: string;
@@ -42,16 +45,16 @@ export function StackCards({ areas }: { areas: Area[] }) {
 }
 
 function StackCard({ area, index, total, progress }: { area: Area; index: number; total: number; progress: MotionValue<number> }) {
-  const reduce = useReducedMotion();
+  const pinned = useMediaQuery(PINNED);
   const { lang } = useLanguage();
   const start = index / total;
   const targetScale = 1 - (total - index - 1) * 0.05;
-  const scale = useTransform(progress, [start, 1], reduce ? [1, 1] : [1, targetScale]);
-  const imgScale = useTransform(progress, [start - 0.25, start + 0.1], reduce ? [1, 1] : [1.25, 1]);
+  const scale = useTransform(progress, [start, 1], pinned ? [1, targetScale] : [1, 1]);
+  const imgScale = useTransform(progress, [start - 0.25, start + 0.1], pinned ? [1.25, 1] : [1, 1]);
 
   return (
-    // Pinned stacking from tablet up; simple stacked cards on phones (cards can be taller than the screen).
-    <div className="flex items-center py-3 md:sticky md:min-h-svh md:py-[calc(var(--nav-h)+1rem)]" style={{ top: `${index * 22}px` }}>
+    // Pinned stacking on roomy screens; simple stacked cards on phones and short (landscape) screens.
+    <div className="stack-slot" style={{ top: `${index * 22}px` }}>
       <motion.article
         id={`stack-${area.id}`}
         style={{ scale, background: BG[area.accent] ?? BG.sand, transformOrigin: "top center" }}

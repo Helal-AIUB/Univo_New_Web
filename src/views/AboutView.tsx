@@ -93,8 +93,8 @@ export function AboutView() {
                     transition={{ type: "spring", stiffness: 300, damping: 15 }}
                   />
                   <Reveal x={left ? -50 : 50} y={0} className={left ? "md:text-right" : "md:order-2"}>
-                    <p className="font-display text-lg font-bold text-lime">{m.year}</p>
-                    <h3 className="h3 mt-2 text-cream">{m.title}</h3>
+                    {m.year && <p className="font-display text-lg font-bold text-lime">{m.year}</p>}
+                    <h3 className={`h3 text-cream ${m.year ? "mt-2" : ""}`}>{m.title}</h3>
                     <p className={`text-soft mt-2 md:max-w-sm ${left ? "md:ml-auto" : ""}`}>{m.text}</p>
                   </Reveal>
                   <div className={left ? "" : "md:order-1"}>

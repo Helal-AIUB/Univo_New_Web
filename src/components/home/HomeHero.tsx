@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
 import { motion, useMotionValue, useScroll, useSpring, useTransform } from "framer-motion";
-import { useReducedMotion } from "@/components/motion/useReducedMotion";
+import { useCalmMotion, useReducedMotion } from "@/components/motion/useReducedMotion";
 import { ArrowUpRight, BadgeCheck } from "lucide-react";
 import { home } from "@/lib/content";
 import { GradientMesh, Leaves, Rings } from "@/components/ui/Decor";
@@ -18,13 +18,15 @@ export function HomeHero() {
   const ref = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
 
-  // Scroll-linked parallax
+  const calm = useCalmMotion();
+
+  // Scroll-linked parallax (larger screens only: on phones it pushes the copy into the photo)
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
-  const yImage = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [0, 140]);
-  const yInset = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [0, -100]);
-  const yText = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [0, 90]);
-  const rotRings = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [0, 50]);
-  const fade = useTransform(scrollYProgress, [0, 0.8], [1, reduce ? 1 : 0.15]);
+  const yImage = useTransform(scrollYProgress, [0, 1], calm ? [0, 0] : [0, 140]);
+  const yInset = useTransform(scrollYProgress, [0, 1], calm ? [0, 0] : [0, -100]);
+  const yText = useTransform(scrollYProgress, [0, 1], calm ? [0, 0] : [0, 90]);
+  const rotRings = useTransform(scrollYProgress, [0, 1], calm ? [0, 0] : [0, 50]);
+  const fade = useTransform(scrollYProgress, [0, 0.8], [1, calm ? 1 : 0.15]);
 
   // Pointer-linked depth (desktop)
   const mx = useMotionValue(0);
@@ -93,14 +95,14 @@ export function HomeHero() {
         </motion.div>
 
         {/* Visual stack */}
-        <div className="relative mx-auto w-full max-w-[26rem] lg:max-w-none">
+        <div className="relative mx-auto w-full max-w-[26rem] lg:max-w-[min(100%,64svh)]">
           <div className="hero-halo" aria-hidden="true" />
           <motion.div style={{ y: yImage }} className="relative ml-auto w-[82%]">
             <motion.div
               style={{ x: imgX, y: imgY }}
               className="enter-pop relative aspect-[3/4] overflow-hidden shape-arch shadow-2xl"
             >
-              <Image src={h.image.src} alt={h.image.alt} fill priority fetchPriority="high" sizes="(min-width: 1024px) 34vw, 80vw" className="img-cover kenburns" />
+              <Image src={h.image.src} alt={h.image.alt} fill loading="eager" fetchPriority="high" sizes="(min-width: 1024px) 34vw, 80vw" className="img-cover kenburns" />
               <div className="absolute inset-0 bg-gradient-to-t from-plum-950/50 via-transparent to-transparent" />
             </motion.div>
           </motion.div>

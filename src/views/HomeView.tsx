@@ -175,14 +175,14 @@ export function HomeView() {
                 <Tilt className="group h-full rounded-[var(--radius-card)]" max={8}>
                   <Link
                     href={card.href}
-                    className={`tone-${card.tone} relative flex min-h-72 flex-col justify-between overflow-hidden rounded-[var(--radius-card)] p-8`}
+                    className={`tone-${card.tone} relative flex h-full min-h-56 flex-col justify-between gap-6 overflow-hidden rounded-[var(--radius-card)] p-6 md:min-h-72 lg:p-8`}
                   >
                     <Blob className="pointer-events-none absolute -right-12 -top-12 w-48 opacity-40 transition-transform duration-700 group-hover:rotate-45 group-hover:scale-150" color="#ffffff" />
                     <span className="relative grid h-14 w-14 place-items-center rounded-2xl bg-plum-950 text-lime transition-transform duration-500 group-hover:-rotate-12 group-hover:scale-110">
                       <Icon name={card.icon} size={26} />
                     </span>
                     <div className="relative">
-                      <h3 className="font-display text-4xl font-extrabold tracking-tight">{card.title}</h3>
+                      <h3 className="font-display text-3xl font-extrabold tracking-tight lg:text-4xl">{card.title}</h3>
                       <p className="mt-2 font-medium opacity-80">{card.text}</p>
                       <span className="mt-6 inline-flex items-center gap-2 font-bold">
                         {h.involve.cardCta}

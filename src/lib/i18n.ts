@@ -22,8 +22,14 @@ function isPair(v: unknown): v is { en: unknown; bn: unknown } {
   return keys.length === 2 && keys.includes("en") && keys.includes("bn");
 }
 
+/* "[CONFIRM WITH UNIVO …]" notes in /data are reminders for the team: visible while
+   developing, removed from the live site (a value that was only a note becomes empty). */
+const HIDE_NOTES = process.env.NODE_ENV === "production";
+const NOTE = /\s*\[CONFIRM[^\]]*\]/g;
+
 export function localize<T>(data: T, lang: Lang): Localized<T> {
   const walk = (v: unknown): unknown => {
+    if (HIDE_NOTES && typeof v === "string" && v.includes("[CONFIRM")) return v.replace(NOTE, "").trim();
     if (isPair(v)) {
       const chosen = v[lang];
       // Fall back to English when a Bangla value is left empty.
