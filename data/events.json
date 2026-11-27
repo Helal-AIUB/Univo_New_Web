@@ -1,0 +1,201 @@
+{
+  "_HOW_TO_ADD_AN_EVENT": [
+    "1. Copy the whole block inside \"_template\" below (from { to }).",
+    "2. Paste it as the FIRST entry of \"items\" and put a comma after its closing }.",
+    "3. Change \"slug\" (lowercase-with-dashes, unique). The event page appears at /events/<slug>.",
+    "4. Fill in the texts in both languages. Anything left empty (\"\" or []) is simply hidden.",
+    "5. Create your Google Form → Send → link icon → copy the link → paste it in registration.formUrl.",
+    "6. Put the poster in /public/events/ and set image.src, width and height.",
+    "7. After the event: set \"status\": \"past\" (and registration.open: false). Add photos to \"gallery\" if you like.",
+    "Tip: validate the file at jsonlint.com if the site shows an error after editing."
+  ],
+
+  "_template": {
+    "slug": "tree-plantation-day-2027",
+    "status": "upcoming",
+    "featured": true,
+    "category": { "en": "Volunteer day", "bn": "স্বেচ্ছাসেবক দিবস" },
+    "title": { "en": "Event name", "bn": "ইভেন্টের নাম" },
+    "summary": { "en": "One short sentence shown on cards.", "bn": "কার্ডে দেখানোর জন্য ছোট এক লাইন।" },
+    "date": "2027-01-15",
+    "endDate": "",
+    "time": { "en": "9:00 AM – 4:00 PM", "bn": "সকাল ৯টা – বিকেল ৪টা" },
+    "location": { "en": "Venue, Upazila, District", "bn": "স্থান, উপজেলা, জেলা" },
+    "mapQuery": "Borhanuddin, Bhola, Bangladesh",
+    "details": [
+      { "en": "First paragraph: what the event is and why it matters.", "bn": "প্রথম অনুচ্ছেদ: ইভেন্টটি কী এবং কেন গুরুত্বপূর্ণ।" },
+      { "en": "Second paragraph: who can join and what to bring.", "bn": "দ্বিতীয় অনুচ্ছেদ: কারা যোগ দিতে পারবেন, কী আনতে হবে।" }
+    ],
+    "highlights": [
+      { "en": "Certificate for every participant", "bn": "প্রত্যেক অংশগ্রহণকারীর জন্য সনদ" },
+      { "en": "Lunch and snacks provided", "bn": "দুপুরের খাবার ও নাস্তা" }
+    ],
+    "schedule": [
+      { "time": { "en": "9:00 AM", "bn": "সকাল ৯:০০" }, "title": { "en": "Registration & welcome", "bn": "নিবন্ধন ও স্বাগত" } },
+      { "time": { "en": "10:00 AM", "bn": "সকাল ১০:০০" }, "title": { "en": "Main activity", "bn": "মূল কার্যক্রম" } }
+    ],
+    "registration": {
+      "open": true,
+      "formUrl": "https://docs.google.com/forms/d/e/XXXXXXXXXXXX/viewform",
+      "embed": true,
+      "deadline": "2027-01-10",
+      "fee": { "en": "Free", "bn": "বিনামূল্যে" },
+      "seats": { "en": "50 seats", "bn": "৫০টি আসন" },
+      "note": { "en": "We will confirm your seat by phone.", "bn": "ফোনে আপনার আসন নিশ্চিত করা হবে।" }
+    },
+    "image": {
+      "src": "/events/your-poster.jpg",
+      "width": 1200,
+      "height": 1500,
+      "focus": "50% 30%",
+      "alt": { "en": "Describe the picture", "bn": "ছবির বর্ণনা" }
+    },
+    "gallery": [],
+    "link": ""
+  },
+
+  "seo": {
+    "title": { "en": "Events", "bn": "ইভেন্ট" },
+    "description": {
+      "en": "Upcoming and past Univo events — volunteer gatherings, climate rallies and community action in Bangladesh.",
+      "bn": "ইউনিভোর আসন্ন ও সম্পন্ন ইভেন্ট — স্বেচ্ছাসেবক সমাবেশ, জলবায়ু র‍্যালি ও কমিউনিটি কার্যক্রম।"
+    }
+  },
+
+  "hero": {
+    "eyebrow": { "en": "Events", "bn": "ইভেন্ট" },
+    "title": { "en": "Show up. Gather. Act.", "bn": "আসুন সকলে মিলে কাজ করি" },
+    "text": { "en": "Where our volunteer family meets, learns and moves.", "bn": "যেখানে আমাদের স্বেচ্ছাসেবক পরিবার মিলিত হয়, শেখে আর এগিয়ে যায়।" }
+  },
+
+  "upcomingTitle": { "en": "Upcoming", "bn": "আসন্ন" },
+  "pastTitle": { "en": "Past events", "bn": "সম্পন্ন ইভেন্ট" },
+  "galleryTitle": { "en": "Moments", "bn": "মুহূর্তগুলো" },
+
+  "emptyUpcoming": {
+    "title": { "en": "The next gathering is brewing.", "bn": "পরের আয়োজন প্রস্তুত হচ্ছে।" },
+    "text": { "en": "Follow us on Facebook to hear first.", "bn": "সবার আগে জানতে ফেসবুকে আমাদের ফলো করুন।" },
+    "button": { "en": "Follow Univo", "bn": "ইউনিভো ফলো করুন" }
+  },
+
+  "_labels_readme": "Words used on event cards and event pages. Change them here; they apply to every event.",
+  "labels": {
+    "back": { "en": "All events", "bn": "সব ইভেন্ট" },
+    "nextEvent": { "en": "Next event", "bn": "পরবর্তী ইভেন্ট" },
+    "details": { "en": "View details", "bn": "বিস্তারিত দেখুন" },
+    "register": { "en": "Register now", "bn": "রেজিস্ট্রেশন করুন" },
+    "registerTitle": { "en": "Reserve your place", "bn": "আপনার জায়গা নিশ্চিত করুন" },
+    "registerText": { "en": "Fill in the form below. It takes about a minute.", "bn": "নিচের ফর্মটি পূরণ করুন। মাত্র এক মিনিট লাগবে।" },
+    "openForm": { "en": "Open form in a new tab", "bn": "নতুন ট্যাবে ফর্ম খুলুন" },
+    "formTrouble": { "en": "Form not loading?", "bn": "ফর্ম লোড হচ্ছে না?" },
+    "registrationOpen": { "en": "Registration open", "bn": "রেজিস্ট্রেশন চলছে" },
+    "registrationClosed": { "en": "Registration closed", "bn": "রেজিস্ট্রেশন বন্ধ" },
+    "registrationSoon": { "en": "Registration opens soon", "bn": "রেজিস্ট্রেশন শিগগিরই শুরু হবে" },
+    "closedText": { "en": "Registration for this event is closed. Follow us for the next one.", "bn": "এই ইভেন্টের রেজিস্ট্রেশন বন্ধ হয়েছে। পরের আয়োজনের খবর পেতে আমাদের ফলো করুন।" },
+    "completed": { "en": "Completed", "bn": "সম্পন্ন" },
+    "about": { "en": "About this event", "bn": "ইভেন্ট সম্পর্কে" },
+    "highlights": { "en": "What to expect", "bn": "যা যা থাকছে" },
+    "schedule": { "en": "Schedule", "bn": "সময়সূচি" },
+    "photos": { "en": "Photos", "bn": "ছবি" },
+    "glance": { "en": "At a glance", "bn": "এক নজরে" },
+    "when": { "en": "Date", "bn": "তারিখ" },
+    "time": { "en": "Time", "bn": "সময়" },
+    "where": { "en": "Venue", "bn": "স্থান" },
+    "fee": { "en": "Fee", "bn": "ফি" },
+    "seats": { "en": "Seats", "bn": "আসন" },
+    "deadline": { "en": "Register by", "bn": "রেজিস্ট্রেশনের শেষ তারিখ" },
+    "directions": { "en": "Get directions", "bn": "ম্যাপে দেখুন" },
+    "addToCalendar": { "en": "Add to calendar", "bn": "ক্যালেন্ডারে যোগ করুন" },
+    "related": { "en": "Read the campaign story", "bn": "ক্যাম্পেইনের গল্প পড়ুন" },
+    "startsIn": { "en": "Starts in", "bn": "শুরু হতে বাকি" },
+    "days": { "en": "Days", "bn": "দিন" },
+    "hours": { "en": "Hours", "bn": "ঘণ্টা" },
+    "minutes": { "en": "Min", "bn": "মিনিট" },
+    "seconds": { "en": "Sec", "bn": "সেকেন্ড" },
+    "more": { "en": "More events", "bn": "আরও ইভেন্ট" },
+    "questions": { "en": "Questions? Call us", "bn": "প্রশ্ন আছে? কল করুন" }
+  },
+
+  "_items_readme": "status: \"upcoming\" or \"past\". date: YYYY-MM-DD when known (shows a day/month badge and a countdown); otherwise short text like \"2025\" or \"TBC\". Upcoming events are sorted by date automatically; the one with \"featured\": true (or the nearest) is shown large on Home and Events.",
+  "items": [
+    {
+      "slug": "volunteer-campfire-2026",
+      "status": "past",
+      "featured": false,
+      "category": { "en": "Volunteer gathering", "bn": "স্বেচ্ছাসেবক সমাবেশ" },
+      "title": { "en": "Univo Volunteer Campfire", "bn": "ইউনিভো স্বেচ্ছাসেবক ক্যাম্পফায়ার" },
+      "summary": { "en": "Two days. One campfire. A growing volunteer family.", "bn": "দুই দিন। এক ক্যাম্পফায়ার। বেড়ে ওঠা এক স্বেচ্ছাসেবক পরিবার।" },
+      "date": "2026-11-06",
+      "endDate": "2026-11-07",
+      "time": { "en": "", "bn": "" },
+      "location": { "en": "Char Kukrimukri, Bhola", "bn": "চর কুকরিমুকরি, ভোলা" },
+      "mapQuery": "Char Kukri Mukri, Bhola, Bangladesh",
+      "details": [],
+      "highlights": [],
+      "schedule": [],
+      "registration": {
+        "open": false,
+        "formUrl": "",
+        "embed": true,
+        "deadline": "",
+        "fee": { "en": "", "bn": "" },
+        "seats": { "en": "", "bn": "" },
+        "note": { "en": "", "bn": "" }
+      },
+      "image": {
+        "src": "/campaign/image.png",
+        "width": 1638,
+        "height": 2047,
+        "focus": "50% 20%",
+        "alt": { "en": "Poster: Univo Volunteer Campfire, 6–7 November 2026, Char Kukrimukri", "bn": "পোস্টার: ইউনিভো স্বেচ্ছাসেবক ক্যাম্পফায়ার, ৬–৭ নভেম্বর ২০২৬, চর কুকরিমুকরি" }
+      },
+      "gallery": [],
+      "link": ""
+    },
+    {
+      "slug": "renewable-energy-fest-2025",
+      "status": "past",
+      "category": { "en": "Youth rally", "bn": "তরুণদের সমাবেশ" },
+      "title": { "en": "Renewable Energy Fest 2025", "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫" },
+      "summary": { "en": "Youth rally and stage moment for clean energy.", "bn": "পরিচ্ছন্ন জ্বালানির দাবিতে তরুণদের সমাবেশ ও মঞ্চে উপস্থিতি।" },
+      "date": "2025",
+      "location": { "en": "Dhaka", "bn": "ঢাকা" },
+      "image": {
+        "src": "/cart/mission.jpg",
+        "width": 590,
+        "height": 590,
+        "focus": "50% 40%",
+        "alt": { "en": "Univo team members on stage at Renewable Energy Fest 2025", "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এর মঞ্চে ইউনিভো টিম" }
+      },
+      "gallery": [
+        { "src": "/cart/mission2.jpg", "width": 590, "height": 590, "alt": { "en": "Young participants celebrating at Renewable Energy Fest 2025", "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এ তরুণদের উচ্ছ্বাস" } },
+        { "src": "/cart/mission3.jpg", "width": 590, "height": 590, "alt": { "en": "Youth rally with clean-energy placards", "bn": "পরিচ্ছন্ন জ্বালানির প্ল্যাকার্ড হাতে তরুণদের সমাবেশ" } }
+      ],
+      "link": "/campaigns/youth-for-clean-energy"
+    },
+    {
+      "slug": "warmth-on-the-coast-distribution",
+      "status": "past",
+      "category": { "en": "Winter support", "bn": "শীতকালীন সহায়তা" },
+      "title": { "en": "Warmth on the Coast", "bn": "উপকূলে উষ্ণতা" },
+      "summary": { "en": "Winter support delivered by hand.", "bn": "নিজ হাতে পৌঁছে দেওয়া শীতের সহায়তা।" },
+      "date": "TBC",
+      "location": { "en": "Basonbhanga Char, Bhola", "bn": "বাসনভাঙ্গা চর, ভোলা" },
+      "image": {
+        "src": "/cart/mission4.jpg",
+        "width": 206,
+        "height": 206,
+        "focus": "50% 40%",
+        "alt": { "en": "Univo volunteers handing over winter supplies in Basonbhanga Char", "bn": "বাসনভাঙ্গা চরে শীতবস্ত্র তুলে দিচ্ছেন ইউনিভোর স্বেচ্ছাসেবকেরা" }
+      },
+      "link": "/campaigns/warmth-on-the-coast"
+    }
+  ],
+
+  "gallery": [
+    { "src": "/cart/mission2.jpg", "width": 590, "height": 590, "alt": { "en": "Young participants celebrating at Renewable Energy Fest 2025", "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এ তরুণদের উচ্ছ্বাস" } },
+    { "src": "/cart/mission3.jpg", "width": 590, "height": 590, "alt": { "en": "Youth rally with clean-energy placards", "bn": "পরিচ্ছন্ন জ্বালানির প্ল্যাকার্ড হাতে তরুণদের সমাবেশ" } },
+    { "src": "/cart/mission.jpg", "width": 590, "height": 590, "alt": { "en": "Univo on stage at Renewable Energy Fest 2025", "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এর মঞ্চে ইউনিভো" } },
+    { "src": "/campaign/image.png", "width": 1638, "height": 2047, "alt": { "en": "Univo Volunteer Campfire poster", "bn": "ইউনিভো স্বেচ্ছাসেবক ক্যাম্পফায়ারের পোস্টার" } }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "_readme": "Global settings. Every text is written twice: { \"en\": \"English\", \"bn\": \"বাংলা\" }. Edit both. Empty values (\"\") are hidden on the site. Search for [CONFIRM WITH UNIVO] to find placeholders.",
+  "name": "Univo",
+  "legalName": {
+    "en": "Univo Youth Organisation",
+    "bn": "ইউনিভো যুব সংঘ"
+  },
+  "tagline": {
+    "en": "Rooted in youth. Rising for the planet.",
+    "bn": "শিকড়ে তারুণ্য জেগে উঠি পৃথিবীর জন্য"
+  },
+  "description": {
+    "en": "Univo is a youth-led social organisation in coastal Bangladesh working on climate change, WASH, health, education, nutrition, food security, environment, agriculture, renewable energy, disaster risk reduction and coastal resilience.",
+    "bn": "ইউনিভো উপকূলীয় বাংলাদেশের একটি তরুণ-নেতৃত্বাধীন সামাজিক সংগঠন — জলবায়ু পরিবর্তন, ওয়াশ, স্বাস্থ্য, শিক্ষা, পুষ্টি, খাদ্য নিরাপত্তা, পরিবেশ, কৃষি, নবায়নযোগ্য জ্বালানি, দুর্যোগ ঝুঁকি হ্রাস ও উপকূলীয় সহনশীলতা নিয়ে কাজ করে।"
+  },
+  "keywords": [
+    "Univo",
+    "ইউনিভো যুব সংঘ",
+    "youth organisation Bangladesh",
+    "climate change Bangladesh",
+    "WASH Bangladesh",
+    "coastal resilience Bhola",
+    "disaster risk reduction Bangladesh",
+    "renewable energy youth",
+    "food security nutrition Bangladesh",
+    "education health Bhola",
+    "donate Bangladesh youth"
+  ],
+  "url": "https://univo.org",
+  "copyrightYear": 2026,
+  "lastUpdated": "2026-11-14",
+  "logo": {
+    "src": "/logo/image.png",
+    "width": 1525,
+    "height": 524,
+    "alt": {
+      "en": "Univo logo",
+      "bn": "ইউনিভো লোগো"
+    }
+  },
+  "ogImage": {
+    "src": "/cart/mission2.jpg",
+    "width": 590,
+    "height": 590,
+    "alt": "Univo volunteers celebrating together at Renewable Energy Fest 2025"
+  },
+  "contact": {
+    "_note": "phoneHref is the international format used for tap-to-call links.",
+    "email": "",
+    "phone": "01825358009",
+    "phoneHref": "+8801825358009",
+    "phoneNote": {
+      "en": "Call or WhatsApp",
+      "bn": "কল অথবা হোয়াটসঅ্যাপ"
+    },
+    "address": {
+      "en": "Borhanuddin, Bhola, Bangladesh",
+      "bn": "বোরহানউদ্দিন, ভোলা, বাংলাদেশ"
+    },
+    "mapQuery": "Borhanuddin, Bhola, Bangladesh"
+  },
+  "socials": [
+    {
+      "platform": "facebook",
+      "label": "Facebook",
+      "url": "https://www.facebook.com/univo.org"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": ""
+    },
+    {
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": ""
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": ""
+    }
+  ],
+  "registration": {
+    "authority": {
+      "en": "Department of Youth Development, Bhola",
+      "bn": "যুব উন্নয়ন অধিদপ্তর, ভোলা"
+    },
+    "number": "যুউঅ/ভোলা-১১০",
+    "certificateImage": "/Certificate/image.png",
+    "certificateWidth": 1600,
+    "certificateHeight": 1200,
+    "certificateAlt": {
+      "en": "Univo's registration certificate from the Department of Youth Development, Bhola",
+      "bn": "যুব উন্নয়ন অধিদপ্তর, ভোলা কর্তৃক প্রদত্ত ইউনিভোর নিবন্ধন সনদ"
+    }
+  },
+  "_nav_readme": "Menu items. 'icon' is shown in the phone menu — any icon name listed in src/components/ui/Icon.tsx.",
+  "nav": [
+    {
+      "label": {
+        "en": "Home",
+        "bn": "হোম"
+      },
+      "href": "/",
+      "icon": "House"
+    },
+    {
+      "label": {
+        "en": "About",
+        "bn": "আমাদের কথা"
+      },
+      "href": "/about",
+      "icon": "Info"
+    },
+    {
+      "label": {
+        "en": "Our Work",
+        "bn": "আমাদের কাজ"
+      },
+      "href": "/our-work",
+      "icon": "Sprout"
+    },
+    {
+      "label": {
+        "en": "Campaigns",
+        "bn": "ক্যাম্পেইন"
+      },
+      "href": "/campaigns",
+      "icon": "Megaphone"
+    },
+    {
+      "label": {
+        "en": "Events",
+        "bn": "ইভেন্ট"
+      },
+      "href": "/events",
+      "icon": "CalendarDays"
+    },
+    {
+      "label": {
+        "en": "Team",
+        "bn": "টিম"
+      },
+      "href": "/team",
+      "icon": "Users"
+    },
+    {
+      "label": {
+        "en": "Gallery",
+        "bn": "গ্যালারি"
+      },
+      "href": "/gallery",
+      "icon": "Images"
+    },
+    {
+      "label": {
+        "en": "Contact",
+        "bn": "যোগাযোগ"
+      },
+      "href": "/contact",
+      "icon": "Send"
+    }
+  ],
+  "headerCta": {
+    "label": {
+      "en": "Donate",
+      "bn": "অনুদান দিন"
+    },
+    "href": "/donate"
+  },
+  "footer": {
+    "blurb": {
+      "en": "Youth-led action for climate, communities and resilient coasts in Bangladesh.",
+      "bn": "জলবায়ু, জনগোষ্ঠী ও সহনশীল উপকূলের জন্য বাংলাদেশের তরুণদের উদ্যোগ।"
+    },
+    "columns": [
+      {
+        "title": {
+          "en": "Explore",
+          "bn": "ঘুরে দেখুন"
+        },
+        "links": [
+          {
+            "label": {
+              "en": "About",
+              "bn": "আমাদের কথা"
+            },
+            "href": "/about"
+          },
+          {
+            "label": {
+              "en": "Our Work",
+              "bn": "আমাদের কাজ"
+            },
+            "href": "/our-work"
+          },
+          {
+            "label": {
+              "en": "Campaigns",
+              "bn": "ক্যাম্পেইন"
+            },
+            "href": "/campaigns"
+          },
+          {
+            "label": {
+              "en": "Events",
+              "bn": "ইভেন্ট"
+            },
+            "href": "/events"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "People",
+          "bn": "মানুষ"
+        },
+        "links": [
+          {
+            "label": {
+              "en": "Team",
+              "bn": "টিম"
+            },
+            "href": "/team"
+          },
+          {
+            "label": {
+              "en": "Gallery",
+              "bn": "গ্যালারি"
+            },
+            "href": "/gallery"
+          },
+          {
+            "label": {
+              "en": "Contact",
+              "bn": "যোগাযোগ"
+            },
+            "href": "/contact"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Act",
+          "bn": "কাজে নামুন"
+        },
+        "links": [
+          {
+            "label": {
+              "en": "Volunteer",
+              "bn": "স্বেচ্ছাসেবক হোন"
+            },
+            "href": "/contact"
+          },
+          {
+            "label": {
+              "en": "Partner",
+              "bn": "অংশীদার হোন"
+            },
+            "href": "/contact"
+          },
+          {
+            "label": {
+              "en": "Donate",
+              "bn": "অনুদান দিন"
+            },
+            "href": "/donate"
+          }
+        ]
+      }
+    ]
+  },
+  "newsletter": {
+    "eyebrow": {
+      "en": "Newsletter",
+      "bn": "নিউজলেটার"
+    },
+    "title": {
+      "en": "Stories from the ground.",
+      "bn": "মাঠের গল্প, আপনার কাছে।"
+    },
+    "text": {
+      "en": "Occasional updates. No spam.",
+      "bn": "মাঝে মাঝে আপডেট। কোনো স্প্যাম নয়।"
+    },
+    "placeholder": {
+      "en": "Your email",
+      "bn": "আপনার ইমেইল"
+    },
+    "button": {
+      "en": "Subscribe",
+      "bn": "সাবস্ক্রাইব"
+    },
+    "success": {
+      "en": "You're in. Welcome to Univo.",
+      "bn": "স্বাগতম! আপনি এখন ইউনিভো পরিবারের অংশ।"
+    }
+  },
+  "forms": {
+    "_readme": "Paste a Formspree endpoint for each form (e.g. https://formspree.io/f/abcdwxyz). One endpoint can be reused. Until then forms validate but show a 'not connected yet' message.",
+    "contact": "",
+    "donate": "",
+    "newsletter": ""
+  },
+  "notFound": {
+    "code": "404",
+    "title": {
+      "en": "This path has washed away.",
+      "bn": "এই পথটি জলে ভেসে গেছে।"
+    },
+    "text": {
+      "en": "The page you're looking for isn't here. Let's get you back on solid ground.",
+      "bn": "আপনি যে পাতাটি খুঁজছেন তা এখানে নেই। চলুন, শক্ত মাটিতে ফিরে যাই।"
+    },
+    "button": {
+      "en": "Back home",
+      "bn": "হোমে ফিরুন"
+    }
+  }
+}

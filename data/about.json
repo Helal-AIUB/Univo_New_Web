@@ -1,0 +1,250 @@
+{
+  "seo": {
+    "title": {
+      "en": "About Univo",
+      "bn": "ইউনিভো সম্পর্কে"
+    },
+    "description": {
+      "en": "Univo's mission, vision, values and story — a youth-led organisation for climate, land and child safety in Bangladesh.",
+      "bn": "ইউনিভোর লক্ষ্য, স্বপ্ন, মূল্যবোধ ও গল্প — জলবায়ু, ভূমি ও শিশু সুরক্ষায় তরুণদের সংগঠন।"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "About us",
+      "bn": "আমাদের কথা"
+    },
+    "title": {
+      "en": "Young. Local. Unstoppable.",
+      "bn": "তরুণ। স্থানীয়। অপ্রতিরোধ্য।"
+    },
+    "text": {
+      "en": "We are young people turning worry about our planet into work on the ground.",
+      "bn": "আমরা তরুণেরা পৃথিবী নিয়ে দুশ্চিন্তাকে মাঠের কাজে রূপ দিই।"
+    },
+    "image": {
+      "src": "/cart/mission2.jpg",
+      "width": 590,
+      "height": 590,
+      "alt": {
+        "en": "Univo volunteers celebrating together at Renewable Energy Fest 2025",
+        "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এ ইউনিভোর স্বেচ্ছাসেবকেরা"
+      }
+    }
+  },
+  "_draft_note": "Mission and vision are drafted from Univo's focus areas. [CONFIRM WITH UNIVO] the exact wording.",
+  "mission": {
+    "eyebrow": {
+      "en": "Mission",
+      "bn": "লক্ষ্য"
+    },
+    "title": {
+      "en": "Mobilise youth for a livable planet.",
+      "bn": "বাসযোগ্য পৃথিবীর জন্য তরুণদের সংগঠিত করা।"
+    },
+    "text": {
+      "en": "We raise awareness, raise our voice and act — for the climate, for healthy and resilient coastal communities, and for every child's future.",
+      "bn": "আমরা সচেতনতা ছড়াই, আওয়াজ তুলি আর কাজ করি — জলবায়ুর জন্য, সুস্থ ও সহনশীল উপকূলীয় জনগোষ্ঠীর জন্য, আর প্রতিটি শিশুর ভবিষ্যতের জন্য।"
+    }
+  },
+  "vision": {
+    "eyebrow": {
+      "en": "Vision",
+      "bn": "স্বপ্ন"
+    },
+    "title": {
+      "en": "Every child grows up safe, on a living land.",
+      "bn": "প্রাণবন্ত মাটিতে নিরাপদে বেড়ে উঠুক প্রতিটি শিশু।"
+    },
+    "text": {
+      "en": "A Bangladesh where young people lead, and nature and communities thrive together.",
+      "bn": "এমন এক বাংলাদেশ, যেখানে তরুণেরা নেতৃত্ব দেয় আর প্রকৃতি ও মানুষ একসাথে বেড়ে ওঠে।"
+    }
+  },
+  "values": {
+    "eyebrow": {
+      "en": "Values",
+      "bn": "মূল্যবোধ"
+    },
+    "title": {
+      "en": "What keeps us rooted.",
+      "bn": "যা আমাদের শিকড় ধরে রাখে।"
+    },
+    "items": [
+      {
+        "icon": "Sprout",
+        "title": {
+          "en": "Youth-led",
+          "bn": "তরুণ-নেতৃত্ব"
+        },
+        "text": {
+          "en": "Young people decide, design and deliver.",
+          "bn": "তরুণেরাই সিদ্ধান্ত নেয়, পরিকল্পনা করে, বাস্তবায়ন করে।"
+        }
+      },
+      {
+        "icon": "MapPin",
+        "title": {
+          "en": "Locally rooted",
+          "bn": "স্থানীয় শিকড়"
+        },
+        "text": {
+          "en": "We start where we live — the coast and the chars.",
+          "bn": "আমরা শুরু করি নিজের মাটি থেকে — উপকূল আর চরাঞ্চলে।"
+        }
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": {
+          "en": "Dignity first",
+          "bn": "মর্যাদা সবার আগে"
+        },
+        "text": {
+          "en": "Every child and community, treated with respect.",
+          "bn": "প্রতিটি শিশু ও জনগোষ্ঠীর প্রতি সম্মান।"
+        }
+      },
+      {
+        "icon": "Megaphone",
+        "title": {
+          "en": "Speak & act",
+          "bn": "বলি ও করি"
+        },
+        "text": {
+          "en": "Our voice and our hands, together.",
+          "bn": "আমাদের কণ্ঠ আর আমাদের হাত, একসাথে।"
+        }
+      }
+    ]
+  },
+  "registration": {
+    "eyebrow": {
+      "en": "Accountable",
+      "bn": "জবাবদিহিতা"
+    },
+    "title": {
+      "en": "Officially registered.",
+      "bn": "সরকারিভাবে নিবন্ধিত।"
+    },
+    "text": {
+      "en": "Univo is registered as a youth organisation with the Department of Youth Development, Bhola.",
+      "bn": "ইউনিভো যুব উন্নয়ন অধিদপ্তর, ভোলা-তে যুব সংগঠন হিসেবে নিবন্ধিত।"
+    },
+    "authorityLabel": {
+      "en": "Authority",
+      "bn": "কর্তৃপক্ষ"
+    },
+    "numberLabel": {
+      "en": "Registration no.",
+      "bn": "নিবন্ধন নম্বর"
+    }
+  },
+  "timeline": {
+    "eyebrow": {
+      "en": "Our story",
+      "bn": "আমাদের গল্প"
+    },
+    "title": {
+      "en": "Rings of growth.",
+      "bn": "বেড়ে ওঠার বলয়।"
+    },
+    "_readme": "Add, remove or reorder milestones. Keep each text short.",
+    "items": [
+      {
+        "year": {
+          "en": "[CONFIRM WITH UNIVO]",
+          "bn": "[CONFIRM WITH UNIVO]"
+        },
+        "title": {
+          "en": "Univo takes root",
+          "bn": "ইউনিভোর শুরু"
+        },
+        "text": {
+          "en": "A group of young friends decide to act for their land and its children.",
+          "bn": "একদল তরুণ বন্ধু সিদ্ধান্ত নেয় — নিজেদের মাটি আর শিশুদের জন্য কাজ করবে।"
+        },
+        "image": "",
+        "imageAlt": {
+          "en": "",
+          "bn": ""
+        }
+      },
+      {
+        "year": {
+          "en": "2025",
+          "bn": "২০২৫"
+        },
+        "title": {
+          "en": "Our voice in Dhaka",
+          "bn": "ঢাকায় আমাদের কণ্ঠ"
+        },
+        "text": {
+          "en": "We join Renewable Energy Fest 2025 and march for energy without emissions.",
+          "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এ যোগ দিয়ে দূষণমুক্ত জ্বালানির দাবিতে মিছিল।"
+        },
+        "image": "/cart/mission3.jpg",
+        "imageAlt": {
+          "en": "Univo members at a youth rally holding placards for clean energy",
+          "bn": "পরিচ্ছন্ন জ্বালানির দাবিতে প্ল্যাকার্ড হাতে ইউনিভোর সদস্যরা"
+        }
+      },
+      {
+        "year": {
+          "en": "[CONFIRM WITH UNIVO]",
+          "bn": "[CONFIRM WITH UNIVO]"
+        },
+        "title": {
+          "en": "Warmth on the Coast",
+          "bn": "উপকূলে উষ্ণতা"
+        },
+        "text": {
+          "en": "Winter support reaches families in Basonbhanga Char, Bhola.",
+          "bn": "ভোলার বাসনভাঙ্গা চরের পরিবারগুলোর কাছে শীতের সহায়তা পৌঁছে যায়।"
+        },
+        "image": "/cart/mission4.jpg",
+        "imageAlt": {
+          "en": "Univo volunteers handing over winter supplies in Basonbhanga Char, Bhola",
+          "bn": "ভোলার বাসনভাঙ্গা চরে শীতবস্ত্র তুলে দিচ্ছেন ইউনিভোর স্বেচ্ছাসেবকেরা"
+        }
+      },
+      {
+        "year": {
+          "en": "2026",
+          "bn": "২০২৬"
+        },
+        "title": {
+          "en": "Officially registered",
+          "bn": "সরকারি নিবন্ধন"
+        },
+        "text": {
+          "en": "Registered with the Department of Youth Development, Bhola.",
+          "bn": "যুব উন্নয়ন অধিদপ্তর, ভোলা-তে নিবন্ধন লাভ।"
+        },
+        "image": "",
+        "imageAlt": {
+          "en": "",
+          "bn": ""
+        }
+      },
+      {
+        "year": {
+          "en": "Nov 2026",
+          "bn": "নভেম্বর ২০২৬"
+        },
+        "title": {
+          "en": "Volunteer Campfire",
+          "bn": "স্বেচ্ছাসেবক ক্যাম্পফায়ার"
+        },
+        "text": {
+          "en": "Our volunteer family gathers for two days in Char Kukrimukri.",
+          "bn": "চর কুকরিমুকরিতে দুই দিনের জন্য একত্র হয় আমাদের স্বেচ্ছাসেবক পরিবার।"
+        },
+        "image": "/campaign/image.png",
+        "imageAlt": {
+          "en": "Poster for the Univo Volunteer Campfire, 6–7 November 2026, Char Kukrimukri",
+          "bn": "ইউনিভো স্বেচ্ছাসেবক ক্যাম্পফায়ারের পোস্টার, ৬–৭ নভেম্বর ২০২৬, চর কুকরিমুকরি"
+        }
+      }
+    ]
+  }
+}

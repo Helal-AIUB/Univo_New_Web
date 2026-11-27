@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": { "en": "Contact", "bn": "যোগাযোগ" },
+    "description": {
+      "en": "Get in touch with Univo — volunteer, partner or just say hello. Borhanuddin, Bhola, Bangladesh.",
+      "bn": "ইউনিভোর সাথে যোগাযোগ করুন — স্বেচ্ছাসেবক বা অংশীদার হতে, কিংবা শুধু শুভেচ্ছা জানাতে"
+    }
+  },
+
+  "hero": {
+    "eyebrow": { "en": "Contact", "bn": "যোগাযোগ" },
+    "title": { "en": "Say hello.", "bn": "কথা হোক" },
+    "text": {
+      "en": "Volunteer, partner, ask, or share an idea — we read everything.",
+      "bn": "স্বেচ্ছাসেবক বা অংশীদার হতে চান, প্রশ্ন বা ভাবনা থাকলে — আমরা সব পড়ি"
+    }
+  },
+
+  "infoTitle": { "en": "Find us", "bn": "আমাদের ঠিকানা" },
+  "socialTitle": { "en": "Follow along", "bn": "আমাদের সাথে থাকুন" },
+  "fallbackEmailText": { "en": "Message us on Facebook", "bn": "ফেসবুকে মেসেজ দিন" },
+  "mapTitle": { "en": "Map showing Borhanuddin, Bhola, Bangladesh", "bn": "বোরহানউদ্দিন, ভোলার মানচিত্র" },
+
+  "form": {
+    "key": "contact",
+    "title": { "en": "Send a message", "bn": "বার্তা পাঠান" },
+    "submit": { "en": "Send message", "bn": "বার্তা পাঠান" },
+    "success": { "en": "Message sent. We'll reply soon!", "bn": "বার্তা পৌঁছেছে। শিগগিরই উত্তর দেব!" },
+    "fields": [
+      { "name": "name", "label": { "en": "Your name", "bn": "আপনার নাম" }, "type": "text", "required": true, "autoComplete": "name" },
+      { "name": "email", "label": { "en": "Email", "bn": "ইমেইল" }, "type": "email", "required": true, "autoComplete": "email" },
+      { "name": "phone", "label": { "en": "Phone (optional)", "bn": "ফোন (ঐচ্ছিক)" }, "type": "tel", "required": false, "autoComplete": "tel" },
+      {
+        "name": "topic",
+        "label": { "en": "I'd like to", "bn": "আমি চাই" },
+        "type": "select",
+        "required": true,
+        "options": [
+          { "en": "Volunteer with Univo", "bn": "ইউনিভোর স্বেচ্ছাসেবক হতে" },
+          { "en": "Partner with Univo", "bn": "ইউনিভোর অংশীদার হতে" },
+          { "en": "Ask about donations", "bn": "অনুদান সম্পর্কে জানতে" },
+          { "en": "Media / press", "bn": "মিডিয়া / সংবাদ" },
+          { "en": "Something else", "bn": "অন্য কিছু" }
+        ]
+      },
+      { "name": "message", "label": { "en": "Message", "bn": "বার্তা" }, "type": "textarea", "required": true }
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "seo": {
+    "title": { "en": "Our Work", "bn": "আমাদের কাজ" },
+    "description": {
+      "en": "Univo works on climate change, WASH, health, education, nutrition, food security, environment, agriculture, renewable energy, disaster risk reduction and coastal resilience in Bangladesh.",
+      "bn": "ইউনিভো জলবায়ু পরিবর্তন, ওয়াশ, স্বাস্থ্য, শিক্ষা, পুষ্টি, খাদ্য নিরাপত্তা, পরিবেশ, কৃষি, নবায়নযোগ্য জ্বালানি, দুর্যোগ ঝুঁকি হ্রাস এবং উপকূলীয় সহনশীলতা নিয়ে কাজ করে।"
+    }
+  },
+
+  "hero": {
+    "eyebrow": { "en": "Our work", "bn": "আমাদের কাজ" },
+    "title": { "en": "Eleven fields. One future.", "bn": "এগারোটি ক্ষেত্র, একটি ভবিষ্যৎ" },
+    "text": {
+      "en": "From climate to classrooms — everything we do is connected.",
+      "bn": "জলবায়ু থেকে শ্রেণিকক্ষ — আমাদের সব কাজ একে অপরের সাথে যুক্ত"
+    }
+  },
+
+  "fieldsSection": {
+    "eyebrow": { "en": "Where we work", "bn": "আমাদের কাজের ক্ষেত্র" },
+    "title": { "en": "Every field, one community.", "bn": "প্রতিটি ক্ষেত্র, একটি জনগোষ্ঠী" },
+    "moreCard": {
+      "title": { "en": "Work with us", "bn": "আমাদের সাথে কাজ করুন" },
+      "text": { "en": "Volunteer or partner in any field.", "bn": "যেকোনো ক্ষেত্রে স্বেচ্ছাসেবক বা অংশীদার হোন" },
+      "href": "/contact"
+    }
+  },
+
+  "featuredSection": {
+    "eyebrow": { "en": "In focus", "bn": "বিশেষ নজরে" },
+    "title": { "en": "Where you can see us at work.", "bn": "যেখানে আমাদের কাজ চোখে পড়ে" }
+  },
+
+  "_areas_readme": "All fields Univo works in, in display order. \"featured\": true shows a large card with a photo (Home stacking cards, Our Work deep-dive, Donate). Featured fields need an image and points. icon = any name listed in src/components/ui/Icon.tsx. accent = lime | sky | sand | plum.",
+  "areas": [
+    {
+      "id": "climate-change",
+      "icon": "ThermometerSun",
+      "featured": true,
+      "title": { "en": "Climate Change", "bn": "জলবায়ু পরিবর্তন" },
+      "tagline": { "en": "Youth voices and local action for a cooler, fairer world.", "bn": "শীতল ও ন্যায্য পৃথিবীর জন্য তরুণদের কণ্ঠ ও স্থানীয় উদ্যোগ" },
+      "points": [
+        { "en": "Youth rallies & dialogues", "bn": "তরুণদের সমাবেশ ও সংলাপ" },
+        { "en": "Climate awareness in communities", "bn": "জনগোষ্ঠীতে জলবায়ু সচেতনতা" },
+        { "en": "Young climate leaders", "bn": "তরুণ জলবায়ু নেতৃত্ব" }
+      ],
+      "image": {
+        "src": "/cart/mission3.jpg",
+        "width": 590,
+        "height": 590,
+        "alt": { "en": "Univo members at a youth climate rally with placards", "bn": "জলবায়ু সমাবেশে প্ল্যাকার্ড হাতে ইউনিভোর সদস্যরা" }
+      },
+      "accent": "lime"
+    },
+    {
+      "id": "wash",
+      "icon": "Droplets",
+      "featured": false,
+      "title": { "en": "WASH — Water, Sanitation & Hygiene", "bn": "ওয়াশ — পানি, স্যানিটেশন ও স্বাস্থ্যবিধি" },
+      "tagline": { "en": "Safe water, clean toilets and healthy hygiene habits.", "bn": "নিরাপদ পানি, পরিচ্ছন্ন স্যানিটেশন আর স্বাস্থ্যকর অভ্যাস" },
+      "points": [],
+      "image": { "src": "", "width": 0, "height": 0, "alt": { "en": "", "bn": "" } },
+      "accent": "sky"
+    },
+    {
+      "id": "health",
+      "icon": "HeartPulse",
+      "featured": false,
+      "title": { "en": "Health", "bn": "স্বাস্থ্য" },
+      "tagline": { "en": "Health awareness that reaches remote communities.", "bn": "দুর্গম জনগোষ্ঠীর কাছে স্বাস্থ্য সচেতনতা পৌঁছে দেওয়া।" },
+      "points": [],
+      "image": { "src": "", "width": 0, "height": 0, "alt": { "en": "", "bn": "" } },
+      "accent": "plum"
+    },
+    {
+      "id": "education",
+      "icon": "GraduationCap",
+      "featured": false,
+      "title": { "en": "Education", "bn": "শিক্ষা" },
+      "tagline": { "en": "Learning that opens doors for every child.", "bn": "প্রতিটি শিশুর জন্য সম্ভাবনার দুয়ার খোলে এমন শিক্ষা" },
+      "points": [],
+      "image": { "src": "", "width": 0, "height": 0, "alt": { "en": "", "bn": "" } },
+      "accent": "sand"
+    },
+    {
+      "id": "nutrition",
+      "icon": "Apple",
+      "featured": false,
+      "title": { "en": "Nutrition", "bn": "পুষ্টি" },
+      "tagline": { "en": "Better nutrition for growing children and mothers.", "bn": "বেড়ে ওঠা শিশু ও মায়েদের জন্য উন্নত পুষ্টি" },
+      "points": [],
+      "image": { "src": "", "width": 0, "height": 0, "alt": { "en": "", "bn": "" } },
+      "accent": "lime"
+    },
+    {
+      "id": "food-security",
+      "icon": "Wheat",
+      "featured": false,
+      "title": { "en": "Food Security", "bn": "খাদ্য নিরাপত্তা" },
+      "tagline": { "en": "Enough safe food for every family, every season.", "bn": "প্রতিটি পরিবারের জন্য, প্রতিটি মৌসুমে পর্যাপ্ত নিরাপদ খাদ্য" },
+      "points": [],
+      "image": { "src": "", "width": 0, "height": 0, "alt": { "en": "", "bn": "" } },
+      "accent": "sand"
+    },
+    {
+      "id": "environment",
+      "icon": "Trees",
+      "featured": true,
+      "title": { "en": "Environment", "bn": "পরিবেশ" },
+      "tagline": { "en": "Protecting land, rivers and green cover.", "bn": "ভূমি, নদী ও সবুজের সুরক্ষা" },
+      "points": [
+        { "en": "Environment awareness sessions", "bn": "পরিবেশ সচেতনতা সেশন" },
+        { "en": "Coastal land & river care", "bn": "উপকূলীয় ভূমি ও নদীর যত্ন" },
+        { "en": "Greening with local youth", "bn": "স্থানীয় তরুণদের সাথে সবুজায়ন" }
+      ],
+      "image": {
+        "src": "/cart/campaign2.jpg",
+        "width": 3684,
+        "height": 5525,
+        "alt": { "en": "A young mangrove tree rooted in water at sunset", "bn": "সূর্যাস্তে জলে শিকড় গেড়ে দাঁড়িয়ে থাকা ম্যানগ্রোভ গাছ" }
+      },
+      "accent": "sky"
+    },
+    {
+      "id": "agriculture",
+      "icon": "Sprout",
+      "featured": false,
+      "title": { "en": "Agriculture", "bn": "কৃষি" },
+      "tagline": { "en": "Climate-smart farming for resilient livelihoods.", "bn": "টেকসই জীবিকার জন্য জলবায়ু-সহনশীল কৃষি" },
+      "points": [],
+      "image": { "src": "", "width": 0, "height": 0, "alt": { "en": "", "bn": "" } },
+      "accent": "lime"
+    },
+    {
+      "id": "renewable-energy",
+      "icon": "Zap",
+      "featured": true,
+      "title": { "en": "Renewable Energy", "bn": "নবায়নযোগ্য জ্বালানি" },
+      "tagline": { "en": "Young voices for clean, fair energy.", "bn": "পরিচ্ছন্ন ও ন্যায্য জ্বালানির পক্ষে তরুণদের কণ্ঠ" },
+      "points": [
+        { "en": "Clean-energy advocacy", "bn": "পরিচ্ছন্ন জ্বালানির পক্ষে অ্যাডভোকেসি" },
+        { "en": "Renewable Energy Fest 2025", "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫" },
+        { "en": "Green jobs, not pollution", "bn": "দূষণ নয়, সবুজ কর্মসংস্থান" }
+      ],
+      "image": {
+        "src": "/cart/mission.jpg",
+        "width": 590,
+        "height": 590,
+        "alt": { "en": "Univo team on stage at Renewable Energy Fest 2025", "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এর মঞ্চে ইউনিভো টিম" }
+      },
+      "accent": "plum"
+    },
+    {
+      "id": "drr",
+      "icon": "LifeBuoy",
+      "featured": false,
+      "title": { "en": "Disaster Risk Reduction (DRR)", "bn": "দুর্যোগ ঝুঁকি হ্রাস (ডিআরআর)" },
+      "tagline": { "en": "Prepared communities, safer lives.", "bn": "প্রস্তুত জনগোষ্ঠী, নিরাপদ জীবন" },
+      "points": [],
+      "image": { "src": "", "width": 0, "height": 0, "alt": { "en": "", "bn": "" } },
+      "accent": "sky"
+    },
+    {
+      "id": "coastal",
+      "icon": "Waves",
+      "featured": true,
+      "title": { "en": "Coastal Resilience & Community Development", "bn": "উপকূলীয় সহনশীলতা ও কমিউনিটি উন্নয়ন" },
+      "tagline": { "en": "Stronger coastal communities, built together.", "bn": "একসাথে গড়ে তোলা শক্তিশালী উপকূলীয় জনগোষ্ঠী" },
+      "points": [
+        { "en": "Seasonal support for char families", "bn": "চরের পরিবারগুলোর জন্য মৌসুমি সহায়তা" },
+        { "en": "Community-led action", "bn": "জনগোষ্ঠীর নেতৃত্বে উদ্যোগ" },
+        { "en": "Standing with remote chars", "bn": "দুর্গম চরের মানুষের পাশে" }
+      ],
+      "image": {
+        "src": "/cart/mission4.jpg",
+        "width": 206,
+        "height": 206,
+        "alt": { "en": "Univo volunteers handing over winter supplies in Basonbhanga Char, Bhola", "bn": "ভোলার বাসনভাঙ্গা চরে শীতবস্ত্র তুলে দিচ্ছেন ইউনিভোর স্বেচ্ছাসেবকেরা" }
+      },
+      "accent": "sand"
+    }
+  ],
+
+  "approach": {
+    "eyebrow": { "en": "How we work", "bn": "আমাদের কাজের ধরন" },
+    "title": { "en": "Learn. Speak. Act.", "bn": "জানি । বলি । করি" },
+    "steps": [
+      { "icon": "Lightbulb", "title": { "en": "Learn", "bn": "জানি" }, "text": { "en": "Understand the issue with the people living it.", "bn": "যারা সমস্যার মধ্যে আছেন, তাদের সাথে মিলে বুঝি" } },
+      { "icon": "Megaphone", "title": { "en": "Speak", "bn": "বলি" }, "text": { "en": "Raise youth voices where decisions are made.", "bn": "যেখানে সিদ্ধান্ত হয়, সেখানে তরুণদের কণ্ঠ পৌঁছে দিই" } },
+      { "icon": "HandHeart", "title": { "en": "Act", "bn": "করি" }, "text": { "en": "Show up on the ground, together.", "bn": "একসাথে মাঠে নেমে কাজ করি" } }
+    ],
+    "cta": { "label": { "en": "See it in action", "bn": "কাজগুলো দেখুন" }, "href": "/campaigns" }
+  }
+}

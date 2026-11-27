@@ -1,0 +1,345 @@
+{
+  "seo": {
+    "title": {
+      "en": "Univo — Youth-led action for climate & coastal communities in Bangladesh",
+      "bn": "ইউনিভো — জলবায়ু ও উপকূলীয় জনগোষ্ঠীর জন্য তরুণদের উদ্যোগ"
+    },
+    "description": {
+      "en": "Univo is a youth-led organisation in Bangladesh working across climate change, WASH, health, education, nutrition, food security, environment, agriculture, renewable energy, DRR and coastal resilience.",
+      "bn": "ইউনিভো বাংলাদেশের তরুণ-নেতৃত্বাধীন সংগঠন — জলবায়ু, ওয়াশ, স্বাস্থ্য, শিক্ষা, পুষ্টি, খাদ্য নিরাপত্তা, পরিবেশ, কৃষি, নবায়নযোগ্য জ্বালানি, দুর্যোগ ঝুঁকি হ্রাস ও উপকূলীয় সহনশীলতায় কাজ করে।"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Youth-led · Bangladesh",
+      "bn": "তরুণদের নেতৃত্বে · বাংলাদেশ"
+    },
+    "_titleLines": "Each line animates in separately. highlightLine = which line (0, 1, 2…) gets the gradient colour.",
+    "titleLines": [
+      {
+        "en": "Rooted in youth.",
+        "bn": "শিকড়ে তারুণ্য"
+      },
+      {
+        "en": "Rising for",
+        "bn": "জেগে উঠি"
+      },
+      {
+        "en": "the planet.",
+        "bn": "পৃথিবীর জন্য"
+      }
+    ],
+    "highlightLine": 2,
+    "text": {
+      "en": "Climate action, safe water, health, learning and resilient coasts — led by young people.",
+      "bn": "জলবায়ু কার্যক্রম, নিরাপদ পানি, স্বাস্থ্য, শিক্ষা আর সহনশীল উপকূল — তরুণদের হাত ধরে।"
+    },
+    "primaryCta": {
+      "label": {
+        "en": "Support our work",
+        "bn": "আমাদের পাশে দাঁড়ান"
+      },
+      "href": "/donate"
+    },
+    "secondaryCta": {
+      "label": {
+        "en": "See our work",
+        "bn": "আমাদের কাজ দেখুন"
+      },
+      "href": "/our-work"
+    },
+    "image": {
+      "src": "/cart/campaign2.jpg",
+      "width": 3684,
+      "height": 5525,
+      "alt": {
+        "en": "A young mangrove tree standing in calm water at sunset",
+        "bn": "সূর্যাস্তের আলোয় শান্ত জলে দাঁড়িয়ে থাকা একটি তরুণ ম্যানগ্রোভ গাছ"
+      }
+    },
+    "insetImage": {
+      "src": "/cart/mission2.jpg",
+      "width": 590,
+      "height": 590,
+      "alt": {
+        "en": "Univo volunteers smiling together at Renewable Energy Fest 2025",
+        "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এ ইউনিভোর স্বেচ্ছাসেবকেরা"
+      }
+    },
+    "badge": {
+      "en": "Registered youth organisation",
+      "bn": "নিবন্ধিত যুব সংগঠন"
+    },
+    "circleText": {
+      "en": "CLIMATE • WATER • HEALTH • COAST • ",
+      "bn": "জলবায়ু • পানি • স্বাস্থ্য • উপকূল • "
+    }
+  },
+  "marquee": [
+    {
+      "en": "Climate Change",
+      "bn": "জলবায়ু পরিবর্তন"
+    },
+    {
+      "en": "WASH",
+      "bn": "ওয়াশ"
+    },
+    {
+      "en": "Health",
+      "bn": "স্বাস্থ্য"
+    },
+    {
+      "en": "Education",
+      "bn": "শিক্ষা"
+    },
+    {
+      "en": "Nutrition",
+      "bn": "পুষ্টি"
+    },
+    {
+      "en": "Food Security",
+      "bn": "খাদ্য নিরাপত্তা"
+    },
+    {
+      "en": "Environment",
+      "bn": "পরিবেশ"
+    },
+    {
+      "en": "Agriculture",
+      "bn": "কৃষি"
+    },
+    {
+      "en": "Renewable Energy",
+      "bn": "নবায়নযোগ্য জ্বালানি"
+    },
+    {
+      "en": "Disaster Risk Reduction",
+      "bn": "দুর্যোগ ঝুঁকি হ্রাস"
+    },
+    {
+      "en": "Coastal Resilience",
+      "bn": "উপকূলীয় সহনশীলতা"
+    }
+  ],
+  "manifesto": {
+    "eyebrow": {
+      "en": "Who we are",
+      "bn": "আমরা কারা"
+    },
+    "text": {
+      "en": "We are young people turning worry into work on the ground — for the climate, for safe water and health, for every child's learning, and for coastal communities that refuse to give up.",
+      "bn": "আমরা তরুণেরা দুশ্চিন্তাকে মাঠের কাজে রূপ দিই — জলবায়ুর জন্য, নিরাপদ পানি ও স্বাস্থ্যের জন্য, প্রতিটি শিশুর শিক্ষার জন্য, আর হার না মানা উপকূলীয় জনগোষ্ঠীর জন্য।"
+    },
+    "cta": {
+      "label": {
+        "en": "Our story",
+        "bn": "আমাদের গল্প"
+      },
+      "href": "/about"
+    }
+  },
+  "stats": {
+    "eyebrow": {
+      "en": "Impact",
+      "bn": "প্রভাব"
+    },
+    "title": {
+      "en": "Growing, one ring at a time.",
+      "bn": "প্রতিটি বলয়ে একটু একটু করে বেড়ে ওঠা।"
+    },
+    "_readme": "Only stats with a number are shown. Set \"value\" to a real, verified number. Leave null to hide. Never estimate.",
+    "items": [
+      {
+        "value": 11,
+        "suffix": "",
+        "label": {
+          "en": "Fields of work",
+          "bn": "কাজের ক্ষেত্র"
+        }
+      },
+      {
+        "value": 2,
+        "suffix": "",
+        "label": {
+          "en": "Campaigns on record",
+          "bn": "সম্পন্ন ক্যাম্পেইন"
+        }
+      },
+      {
+        "value": 5,
+        "suffix": "",
+        "label": {
+          "en": "Core team members",
+          "bn": "কোর টিম সদস্য"
+        }
+      },
+      {
+        "value": null,
+        "suffix": "+",
+        "label": {
+          "en": "Volunteers",
+          "bn": "স্বেচ্ছাসেবক"
+        }
+      },
+      {
+        "value": null,
+        "suffix": "+",
+        "label": {
+          "en": "Families reached",
+          "bn": "পরিবারের কাছে পৌঁছানো"
+        }
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": {
+      "en": "What we do",
+      "bn": "আমরা যা করি"
+    },
+    "title": {
+      "en": "Many roots. One future.",
+      "bn": "অনেক শিকড়। একটি ভবিষ্যৎ।"
+    },
+    "cta": {
+      "label": {
+        "en": "Explore our work",
+        "bn": "আমাদের কাজ দেখুন"
+      },
+      "href": "/our-work"
+    },
+    "fieldsTitle": {
+      "en": "All eleven fields",
+      "bn": "এগারোটি ক্ষেত্র"
+    }
+  },
+  "campaigns": {
+    "eyebrow": {
+      "en": "Campaigns",
+      "bn": "ক্যাম্পেইন"
+    },
+    "title": {
+      "en": "Ideas in action.",
+      "bn": "ভাবনা থেকে কাজে"
+    },
+    "cta": {
+      "label": {
+        "en": "All campaigns",
+        "bn": "সব ক্যাম্পেইন"
+      },
+      "href": "/campaigns"
+    }
+  },
+  "events": {
+    "eyebrow": {
+      "en": "Events",
+      "bn": "ইভেন্ট"
+    },
+    "title": {
+      "en": "Show up. Gather. Act.",
+      "bn": "আসুন সকলে মিলে কাজ করি"
+    },
+    "cta": {
+      "label": {
+        "en": "All events",
+        "bn": "সব ইভেন্ট"
+      },
+      "href": "/events"
+    }
+  },
+  "involve": {
+    "eyebrow": {
+      "en": "Join the movement",
+      "bn": "আন্দোলনে যুক্ত হোন"
+    },
+    "title": {
+      "en": "Your hands. Our planet.",
+      "bn": "আপনার হাত। আমাদের পৃথিবী।"
+    },
+    "cardCta": {
+      "en": "Start here",
+      "bn": "এখান থেকে শুরু"
+    },
+    "cards": [
+      {
+        "icon": "UserPlus",
+        "title": {
+          "en": "Volunteer",
+          "bn": "স্বেচ্ছাসেবক"
+        },
+        "text": {
+          "en": "Give time. Gain a family.",
+          "bn": "সময় দিন, পরিবার পান।"
+        },
+        "href": "/contact",
+        "tone": "lime"
+      },
+      {
+        "icon": "Handshake",
+        "title": {
+          "en": "Partner",
+          "bn": "অংশীদার"
+        },
+        "text": {
+          "en": "Build change with us.",
+          "bn": "একসাথে পরিবর্তন গড়ি।"
+        },
+        "href": "/contact",
+        "tone": "sky"
+      },
+      {
+        "icon": "HandHeart",
+        "title": {
+          "en": "Donate",
+          "bn": "অনুদান"
+        },
+        "text": {
+          "en": "Fuel youth-led action.",
+          "bn": "তরুণদের কাজে শক্তি দিন।"
+        },
+        "href": "/donate",
+        "tone": "sand"
+      }
+    ]
+  },
+  "partners": {
+    "eyebrow": {
+      "en": "Worked alongside",
+      "bn": "যাদের সাথে কাজ করেছি"
+    },
+    "_readme": "Text wordmarks for now. Add a \"logo\" path (e.g. /partners/actionaid.png) to show an image. [CONFIRM WITH UNIVO] that each name may be listed.",
+    "items": [
+      {
+        "name": {
+          "en": "Renewable Energy Fest 2025",
+          "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫"
+        },
+        "logo": "",
+        "url": ""
+      },
+      {
+        "name": {
+          "en": "ActionAid Bangladesh",
+          "bn": "অ্যাকশনএইড বাংলাদেশ"
+        },
+        "logo": "",
+        "url": ""
+      },
+      {
+        "name": {
+          "en": "IESD, BUET",
+          "bn": "আইইএসডি, বুয়েট"
+        },
+        "logo": "",
+        "url": ""
+      },
+      {
+        "name": {
+          "en": "Department of Youth Development",
+          "bn": "যুব উন্নয়ন অধিদপ্তর"
+        },
+        "logo": "",
+        "url": ""
+      }
+    ]
+  }
+}

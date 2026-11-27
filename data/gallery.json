@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": { "en": "Gallery", "bn": "গ্যালারি" },
+    "description": {
+      "en": "Photos from Univo's campaigns, rallies and community work in Bangladesh.",
+      "bn": "ইউনিভোর ক্যাম্পেইন, সমাবেশ ও কমিউনিটি কাজের ছবি।"
+    }
+  },
+
+  "hero": {
+    "eyebrow": { "en": "Gallery", "bn": "গ্যালারি" },
+    "title": { "en": "Moments that moved us.", "bn": "যে মুহূর্তগুলো আমাদের ছুঁয়ে গেছে।" },
+    "text": { "en": "Tap any photo to view it large.", "bn": "বড় করে দেখতে যেকোনো ছবিতে চাপুন।" }
+  },
+
+  "_safeguarding": "CHILD SAFETY: only add photos of children with a parent's/guardian's consent, and never with names or locations that could identify a child.",
+
+  "_filters_readme": "Filter tabs. id \"all\" shows everything. Each photo's \"category\" must match an id.",
+  "filters": [
+    { "id": "all", "label": { "en": "All", "bn": "সব" } },
+    { "id": "climate", "label": { "en": "Climate Action", "bn": "জলবায়ু কার্যক্রম" } },
+    { "id": "community", "label": { "en": "Community", "bn": "কমিউনিটি" } },
+    { "id": "events", "label": { "en": "Events", "bn": "ইভেন্ট" } }
+  ],
+
+  "items": [
+    { "src": "/cart/mission3.jpg", "width": 590, "height": 590, "category": "climate",
+      "alt": { "en": "Youth rally with placards calling for energy without emissions", "bn": "দূষণমুক্ত জ্বালানির দাবিতে প্ল্যাকার্ড হাতে তরুণদের সমাবেশ" },
+      "caption": { "en": "Youth for clean energy · Dhaka", "bn": "পরিচ্ছন্ন জ্বালানির পক্ষে তরুণেরা · ঢাকা" } },
+    { "src": "/campaign/image.png", "width": 1638, "height": 2047, "category": "events",
+      "alt": { "en": "Poster for the Univo Volunteer Campfire in Char Kukrimukri", "bn": "চর কুকরিমুকরিতে ইউনিভো স্বেচ্ছাসেবক ক্যাম্পফায়ারের পোস্টার" },
+      "caption": { "en": "Volunteer Campfire · Nov 2026", "bn": "স্বেচ্ছাসেবক ক্যাম্পফায়ার · নভেম্বর ২০২৬" } },
+    { "src": "/cart/mission2.jpg", "width": 590, "height": 590, "category": "events",
+      "alt": { "en": "Young participants celebrating together at Renewable Energy Fest 2025", "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এ তরুণদের উচ্ছ্বাস" },
+      "caption": { "en": "Renewable Energy Fest 2025", "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫" } },
+    { "src": "/cart/campaign2.jpg", "width": 3684, "height": 5525, "category": "climate",
+      "alt": { "en": "A young mangrove tree standing in water at sunset", "bn": "সূর্যাস্তে জলে দাঁড়িয়ে থাকা তরুণ ম্যানগ্রোভ গাছ" },
+      "caption": { "en": "Roots that hold the coast", "bn": "যে শিকড় উপকূল আগলে রাখে" } },
+    { "src": "/cart/mission.jpg", "width": 590, "height": 590, "category": "events",
+      "alt": { "en": "Univo members on stage with festival organisers", "bn": "উৎসবের আয়োজকদের সাথে মঞ্চে ইউনিভোর সদস্যরা" },
+      "caption": { "en": "On stage · REF 2025", "bn": "মঞ্চে · রিনিউয়েবল এনার্জি ফেস্ট ২০২৫" } },
+    { "src": "/cart/mission4.jpg", "width": 206, "height": 206, "category": "community",
+      "alt": { "en": "Univo volunteers handing over winter supplies in Basonbhanga Char, Bhola", "bn": "ভোলার বাসনভাঙ্গা চরে শীতবস্ত্র তুলে দিচ্ছেন ইউনিভোর স্বেচ্ছাসেবকেরা" },
+      "caption": { "en": "Warmth on the Coast · Bhola", "bn": "উপকূলে উষ্ণতা · ভোলা" } }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "seo": {
+    "title": { "en": "Our Team", "bn": "আমাদের টিম" },
+    "description": { "en": "Meet the young people behind Univo.", "bn": "ইউনিভোর পেছনের তরুণ মানুষগুলোর সাথে পরিচিত হোন।" }
+  },
+
+  "hero": {
+    "eyebrow": { "en": "Team", "bn": "টিম" },
+    "title": { "en": "The hands behind Univo.", "bn": "ইউনিভোর পেছনের হাতগুলো।" },
+    "text": { "en": "Friends, neighbours, changemakers.", "bn": "বন্ধু, প্রতিবেশী, পরিবর্তনের কারিগর।" }
+  },
+
+  "joinCard": {
+    "title": { "en": "Your face here?", "bn": "পরের ছবিটা আপনার?" },
+    "text": { "en": "We're always growing.", "bn": "আমরা প্রতিনিয়ত বড় হচ্ছি।" },
+    "button": { "en": "Get in touch", "bn": "যোগাযোগ করুন" },
+    "href": "/contact"
+  },
+
+  "_members_readme": "Order on the site = order here. The first member is shown as a large featured card. POSITIONS ARE TEMPORARY — update \"role\" once finalised. \"focus\" sets which part of the photo stays visible. Leave a social link \"\" to hide it.",
+  "members": [
+    {
+      "name": { "en": "Sayeed", "bn": "সাঈদ" },
+      "role": { "en": "President", "bn": "সভাপতি" },
+      "bio": { "en": "", "bn": "" },
+      "image": { "src": "/member/sayeed.png", "width": 433, "height": 590, "focus": "50% 40%" },
+      "socials": { "facebook": "", "linkedin": "", "instagram": "", "email": "" }
+    },
+    {
+      "name": { "en": "Helal", "bn": "হেলাল" },
+      "role": { "en": "General Secretary", "bn": "সাধারণ সম্পাদক" },
+      "bio": { "en": "", "bn": "" },
+      "image": { "src": "/member/helal.png", "width": 1374, "height": 1145, "focus": "50% 35%" },
+      "socials": { "facebook": "", "linkedin": "", "instagram": "", "email": "" }
+    },
+    {
+      "name": { "en": "Amir", "bn": "আমির" },
+      "role": { "en": "Organising Secretary", "bn": "সাংগঠনিক সম্পাদক" },
+      "bio": { "en": "", "bn": "" },
+      "image": { "src": "/member/amir.png", "width": 350, "height": 525, "focus": "50% 22%" },
+      "socials": { "facebook": "", "linkedin": "", "instagram": "", "email": "" }
+    },
+    {
+      "name": { "en": "Golam", "bn": "গোলাম" },
+      "role": { "en": "Finance Secretary", "bn": "অর্থ সম্পাদক" },
+      "bio": { "en": "", "bn": "" },
+      "image": { "src": "/member/golam.png", "width": 720, "height": 724, "focus": "50% 30%" },
+      "socials": { "facebook": "", "linkedin": "", "instagram": "", "email": "" }
+    },
+    {
+      "name": { "en": "Tamim", "bn": "তামিম" },
+      "role": { "en": "Media & Communications", "bn": "মিডিয়া ও যোগাযোগ" },
+      "bio": { "en": "", "bn": "" },
+      "image": { "src": "/member/tamim.png", "width": 210, "height": 206, "focus": "50% 30%" },
+      "socials": { "facebook": "", "linkedin": "", "instagram": "", "email": "" }
+    }
+  ]
+}

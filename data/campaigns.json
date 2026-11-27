@@ -1,0 +1,251 @@
+{
+  "seo": {
+    "title": {
+      "en": "Campaigns",
+      "bn": "ক্যাম্পেইন"
+    },
+    "description": {
+      "en": "Univo's campaigns for climate action, land and environment, and the safety of rural children in Bangladesh.",
+      "bn": "জলবায়ু, ভূমি ও পরিবেশ এবং গ্রামীণ শিশুদের সুরক্ষায় ইউনিভোর ক্যাম্পেইনসমূহ"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Campaigns",
+      "bn": "ক্যাম্পেইন"
+    },
+    "title": {
+      "en": "Ideas in action.",
+      "bn": "ভাবনা থেকে কাজে"
+    },
+    "text": {
+      "en": "Every campaign starts with young people who refused to wait.",
+      "bn": "প্রতিটি ক্যাম্পেইনের শুরু সেই তরুণদের হাতে, যারা অপেক্ষা করতে রাজি নয়।"
+    }
+  },
+  "detailLabels": {
+    "back": {
+      "en": "All campaigns",
+      "bn": "সব ক্যাম্পেইন"
+    },
+    "focus": {
+      "en": "Focus",
+      "bn": "ক্ষেত্র"
+    },
+    "where": {
+      "en": "Where",
+      "bn": "কোথায়"
+    },
+    "when": {
+      "en": "When",
+      "bn": "কখন"
+    },
+    "status": {
+      "en": "Status",
+      "bn": "অবস্থা"
+    },
+    "highlights": {
+      "en": "Highlights",
+      "bn": "মূল দিক"
+    },
+    "partners": {
+      "en": "Alongside",
+      "bn": "যাদের সাথে"
+    },
+    "cta": {
+      "en": "Support the next one",
+      "bn": "পরের উদ্যোগে পাশে থাকুন"
+    },
+    "ctaHref": "/donate",
+    "more": {
+      "en": "More campaigns",
+      "bn": "আরও ক্যাম্পেইন"
+    },
+    "photos": {
+      "en": "Photos",
+      "bn": "ছবি"
+    }
+  },
+  "_items_readme": "Copy a block to add a campaign. \"slug\" becomes /campaigns/<slug>. \"category\" must be a field id from work.json (e.g. climate-change, wash, health, education, nutrition, food-security, environment, agriculture, renewable-energy, drr, coastal).",
+  "items": [
+    {
+      "slug": "youth-for-clean-energy",
+      "title": {
+        "en": "Youth for Clean Energy",
+        "bn": "পরিচ্ছন্ন জ্বালানির পক্ষে তরুণেরা"
+      },
+      "subtitle": {
+        "en": "Univo × Renewable Energy Fest 2025",
+        "bn": "ইউনিভো × রিনিউয়েবল এনার্জি ফেস্ট ২০২৫"
+      },
+      "category": "renewable-energy",
+      "status": {
+        "en": "Completed",
+        "bn": "সম্পন্ন"
+      },
+      "date": {
+        "en": "2025",
+        "bn": "২০২৫"
+      },
+      "location": {
+        "en": "Dhaka",
+        "bn": "ঢাকা"
+      },
+      "featured": true,
+      "summary": {
+        "en": "We marched with young people demanding energy without emissions.",
+        "bn": "দূষণমুক্ত জ্বালানির দাবিতে আমরা তরুণদের সাথে মিছিলে হেঁটেছি"
+      },
+      "cover": {
+        "src": "/cart/mission3.jpg",
+        "width": 590,
+        "height": 590,
+        "alt": {
+          "en": "Univo members at a youth rally with placards: 'Youth Demand: Energy Without Emissions!'",
+          "bn": "'দূষণমুক্ত জ্বালানি চাই' প্ল্যাকার্ড হাতে তরুণদের সমাবেশে ইউনিভোর সদস্যরা"
+        }
+      },
+      "body": [
+        {
+          "en": "At Renewable Energy Fest 2025, the Univo team joined youth from across the country to call for clean energy.",
+          "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এ ইউনিভো টিম দেশের নানা প্রান্তের তরুণদের সাথে পরিচ্ছন্ন জ্বালানির দাবি তোলে।"
+        },
+        {
+          "en": "We rallied for green jobs over pollution, and met organisers and climate leaders on stage. [CONFIRM WITH UNIVO: add any award or role details]",
+          "bn": "দূষণ নয়, সবুজ কর্মসংস্থানের দাবিতে আমরা সমাবেশে অংশ নিই এবং মঞ্চে আয়োজক ও জলবায়ু নেতাদের সাথে মিলিত হই। [CONFIRM WITH UNIVO: পুরস্কার বা ভূমিকার তথ্য যোগ করুন]"
+        }
+      ],
+      "highlights": [
+        {
+          "en": "Youth rally for clean energy",
+          "bn": "পরিচ্ছন্ন জ্বালানির দাবিতে সমাবেশ"
+        },
+        {
+          "en": "On stage with the organisers",
+          "bn": "আয়োজকদের সাথে মঞ্চে"
+        },
+        {
+          "en": "New climate connections",
+          "bn": "জলবায়ু আন্দোলনে নতুন সংযোগ"
+        }
+      ],
+      "partners": [
+        {
+          "en": "Renewable Energy Fest 2025",
+          "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫"
+        },
+        {
+          "en": "ActionAid Bangladesh",
+          "bn": "অ্যাকশনএইড বাংলাদেশ"
+        },
+        {
+          "en": "IESD, BUET",
+          "bn": "আইইএসডি, বুয়েট"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/cart/mission.jpg",
+          "width": 590,
+          "height": 590,
+          "alt": {
+            "en": "Univo team members on stage with Renewable Energy Fest 2025 organisers",
+            "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এর মঞ্চে আয়োজকদের সাথে ইউনিভো টিম"
+          }
+        },
+        {
+          "src": "/cart/mission2.jpg",
+          "width": 590,
+          "height": 590,
+          "alt": {
+            "en": "Group of young participants celebrating at Renewable Energy Fest 2025",
+            "bn": "রিনিউয়েবল এনার্জি ফেস্ট ২০২৫-এ তরুণ অংশগ্রহণকারীদের উচ্ছ্বাস"
+          }
+        },
+        {
+          "src": "/cart/mission3.jpg",
+          "width": 590,
+          "height": 590,
+          "alt": {
+            "en": "Youth rally with clean-energy placards",
+            "bn": "পরিচ্ছন্ন জ্বালানির প্ল্যাকার্ড হাতে তরুণদের সমাবেশ"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "warmth-on-the-coast",
+      "title": {
+        "en": "Warmth on the Coast",
+        "bn": "উপকূলে উষ্ণতা"
+      },
+      "subtitle": {
+        "en": "Winter support · Bhola",
+        "bn": "শীতকালীন সহায়তা · ভোলা"
+      },
+      "category": "coastal",
+      "status": {
+        "en": "Completed",
+        "bn": "সম্পন্ন"
+      },
+      "date": {
+        "en": "[CONFIRM WITH UNIVO]",
+        "bn": "[CONFIRM WITH UNIVO]"
+      },
+      "location": {
+        "en": "Basonbhanga Char, Bhola",
+        "bn": "বাসনভাঙ্গা চর, ভোলা"
+      },
+      "featured": true,
+      "summary": {
+        "en": "Winter warmth for families on Bhola's remote chars.",
+        "bn": "ভোলার দুর্গম চরের পরিবারগুলোর জন্য শীতের উষ্ণতা।"
+      },
+      "cover": {
+        "src": "/cart/mission4.jpg",
+        "width": 206,
+        "height": 206,
+        "alt": {
+          "en": "Univo volunteers handing over winter supplies in Basonbhanga Char, Bhola",
+          "bn": "ভোলার বাসনভাঙ্গা চরে শীতবস্ত্র তুলে দিচ্ছেন ইউনিভোর স্বেচ্ছাসেবকেরা"
+        }
+      },
+      "body": [
+        {
+          "en": "Winters on the chars are harsh, and families with children feel it first.",
+          "bn": "চরের শীত কঠিন, আর তার প্রথম ধাক্কা লাগে শিশুদের পরিবারগুলোতে।"
+        },
+        {
+          "en": "Our volunteers travelled to Basonbhanga Char to hand over winter supplies in person. [CONFIRM WITH UNIVO: what was given and how many families]",
+          "bn": "আমাদের স্বেচ্ছাসেবকেরা বাসনভাঙ্গা চরে গিয়ে নিজ হাতে শীতের সামগ্রী পৌঁছে দেন। [CONFIRM WITH UNIVO: কী দেওয়া হয়েছে ও কতটি পরিবার]"
+        }
+      ],
+      "highlights": [
+        {
+          "en": "Delivered by hand",
+          "bn": "নিজ হাতে পৌঁছে দেওয়া"
+        },
+        {
+          "en": "Remote char community",
+          "bn": "দুর্গম চরের জনগোষ্ঠী"
+        },
+        {
+          "en": "Led by local youth",
+          "bn": "স্থানীয় তরুণদের নেতৃত্বে"
+        }
+      ],
+      "partners": [],
+      "gallery": [
+        {
+          "src": "/cart/mission4.jpg",
+          "width": 206,
+          "height": 206,
+          "alt": {
+            "en": "Univo volunteers handing over winter supplies",
+            "bn": "শীতবস্ত্র তুলে দিচ্ছেন ইউনিভোর স্বেচ্ছাসেবকেরা"
+          }
+        }
+      ]
+    }
+  ]
+}

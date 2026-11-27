@@ -1,0 +1,410 @@
+{
+  "seo": {
+    "title": {
+      "en": "Donate",
+      "bn": "অনুদান দিন"
+    },
+    "description": {
+      "en": "Support youth-led climate action and safer childhoods in Bangladesh. Donate to Univo via bKash, Nagad, Rocket or bank transfer.",
+      "bn": "বিকাশ, নগদ, রকেট বা ব্যাংক ট্রান্সফারের মাধ্যমে ইউনিভোকে অনুদান দিন — জলবায়ু কার্যক্রম ও নিরাপদ শৈশবের পাশে দাঁড়ান।"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Donate",
+      "bn": "অনুদান"
+    },
+    "title": {
+      "en": "Fuel youth-led action.",
+      "bn": "তরুণদের কাজে শক্তি দিন।"
+    },
+    "text": {
+      "en": "Every taka goes to work on the ground.",
+      "bn": "প্রতিটি টাকা যায় মাঠের কাজে।"
+    },
+    "image": {
+      "src": "/cart/mission4.jpg",
+      "width": 206,
+      "height": 206,
+      "alt": {
+        "en": "Univo volunteers handing over winter supplies in Bhola",
+        "bn": "ভোলায় শীতবস্ত্র তুলে দিচ্ছেন ইউনিভোর স্বেচ্ছাসেবকেরা"
+      }
+    },
+    "jumpLinks": [
+      {
+        "label": {
+          "en": "Mobile banking",
+          "bn": "মোবাইল ব্যাংকিং"
+        },
+        "href": "#mobile",
+        "icon": "Smartphone"
+      },
+      {
+        "label": {
+          "en": "Bank transfer",
+          "bn": "ব্যাংক ট্রান্সফার"
+        },
+        "href": "#bank",
+        "icon": "Landmark"
+      },
+      {
+        "label": {
+          "en": "Tell us",
+          "bn": "আমাদের জানান"
+        },
+        "href": "#confirm",
+        "icon": "Send"
+      }
+    ]
+  },
+  "methods": {
+    "eyebrow": {
+      "en": "Ways to give",
+      "bn": "অনুদানের মাধ্যম"
+    },
+    "title": {
+      "en": "Give in a minute.",
+      "bn": "এক মিনিটেই অনুদান।"
+    },
+    "mobile": {
+      "id": "mobile",
+      "title": {
+        "en": "Mobile banking",
+        "bn": "মোবাইল ব্যাংকিং"
+      },
+      "text": {
+        "en": "Send money to this number:",
+        "bn": "এই নম্বরে সেন্ড মানি করুন:"
+      },
+      "number": "01825358009",
+      "_providers_readme": "Badges shown under the number. Remove one if it's no longer accepted.",
+      "providers": [
+        {
+          "name": {
+            "en": "bKash",
+            "bn": "বিকাশ"
+          },
+          "color": "#e2136e"
+        },
+        {
+          "name": {
+            "en": "Nagad",
+            "bn": "নগদ"
+          },
+          "color": "#f6921e"
+        },
+        {
+          "name": {
+            "en": "Rocket",
+            "bn": "রকেট"
+          },
+          "color": "#8c3494"
+        }
+      ],
+      "note": {
+        "en": "Personal number — please use “Send Money”.",
+        "bn": "পার্সোনাল নম্বর — অনুগ্রহ করে “সেন্ড মানি” ব্যবহার করুন।"
+      }
+    },
+    "bank": {
+      "id": "bank",
+      "title": {
+        "en": "Bank transfer",
+        "bn": "ব্যাংক ট্রান্সফার"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "Bank",
+            "bn": "ব্যাংক"
+          },
+          "value": {
+            "en": "Islami Bank Bangladesh PLC (IBBL)",
+            "bn": "ইসলামী ব্যাংক বাংলাদেশ পিএলসি (IBBL)"
+          },
+          "copy": false
+        },
+        {
+          "label": {
+            "en": "Account name",
+            "bn": "হিসাবের নাম"
+          },
+          "value": {
+            "en": "Md. Helal Uddin",
+            "bn": "মো. হেলাল উদ্দিন"
+          },
+          "copy": true
+        },
+        {
+          "label": {
+            "en": "Account no.",
+            "bn": "হিসাব নম্বর"
+          },
+          "value": {
+            "en": "2050 777 02 30466937",
+            "bn": "2050 777 02 30466937"
+          },
+          "copy": true
+        },
+        {
+          "label": {
+            "en": "Branch",
+            "bn": "শাখা"
+          },
+          "value": {
+            "en": "Borhanuddin",
+            "bn": "বোরহানউদ্দিন"
+          },
+          "copy": false
+        }
+      ]
+    }
+  },
+  "impact": {
+    "eyebrow": {
+      "en": "Where it goes",
+      "bn": "অনুদান যেখানে যায়"
+    },
+    "title": {
+      "en": "Your gift, many roots deep.",
+      "bn": "আপনার অনুদান, অনেক শিকড়ে।"
+    },
+    "_readme": "Shows the featured fields from work.json. No amounts are claimed."
+  },
+  "steps": {
+    "eyebrow": {
+      "en": "How it works",
+      "bn": "যেভাবে কাজ করে"
+    },
+    "title": {
+      "en": "Three simple steps.",
+      "bn": "সহজ তিনটি ধাপ।"
+    },
+    "items": [
+      {
+        "icon": "Smartphone",
+        "title": {
+          "en": "Send",
+          "bn": "পাঠান"
+        },
+        "text": {
+          "en": "Use mobile banking or bank transfer.",
+          "bn": "মোবাইল ব্যাংকিং বা ব্যাংক ট্রান্সফারে পাঠান।"
+        }
+      },
+      {
+        "icon": "Send",
+        "title": {
+          "en": "Tell us",
+          "bn": "জানান"
+        },
+        "text": {
+          "en": "Share the transaction ID below.",
+          "bn": "নিচের ফর্মে ট্রানজেকশন আইডি দিন।"
+        }
+      },
+      {
+        "icon": "HeartHandshake",
+        "title": {
+          "en": "We confirm",
+          "bn": "নিশ্চিত করি"
+        },
+        "text": {
+          "en": "We'll thank you and share how it's used.",
+          "bn": "আমরা ধন্যবাদ জানাব ও ব্যবহারের তথ্য জানাব।"
+        }
+      }
+    ]
+  },
+  "confirm": {
+    "id": "confirm",
+    "eyebrow": {
+      "en": "Tell us",
+      "bn": "আমাদের জানান"
+    },
+    "title": {
+      "en": "Sent a gift? Let us know.",
+      "bn": "অনুদান পাঠিয়েছেন? আমাদের জানান।"
+    },
+    "text": {
+      "en": "So we can thank you and keep our records transparent.",
+      "bn": "যাতে আমরা ধন্যবাদ জানাতে পারি এবং হিসাব স্বচ্ছ রাখতে পারি।"
+    },
+    "trust": [
+      {
+        "en": "Registered youth organisation",
+        "bn": "নিবন্ধিত যুব সংগঠন"
+      },
+      {
+        "en": "Every gift acknowledged",
+        "bn": "প্রতিটি অনুদানের স্বীকৃতি"
+      },
+      {
+        "en": "Used for work on the ground",
+        "bn": "মাঠের কাজে ব্যবহৃত"
+      }
+    ],
+    "form": {
+      "key": "donate",
+      "submit": {
+        "en": "Send confirmation",
+        "bn": "নিশ্চিতকরণ পাঠান"
+      },
+      "success": {
+        "en": "Thank you for your generosity! We'll be in touch.",
+        "bn": "আপনার উদারতার জন্য ধন্যবাদ! আমরা যোগাযোগ করব।"
+      },
+      "fields": [
+        {
+          "name": "name",
+          "label": {
+            "en": "Full name",
+            "bn": "পূর্ণ নাম"
+          },
+          "type": "text",
+          "required": true,
+          "autoComplete": "name"
+        },
+        {
+          "name": "email",
+          "label": {
+            "en": "Email",
+            "bn": "ইমেইল"
+          },
+          "type": "email",
+          "required": true,
+          "autoComplete": "email"
+        },
+        {
+          "name": "method",
+          "label": {
+            "en": "Sent via",
+            "bn": "যে মাধ্যমে পাঠিয়েছেন"
+          },
+          "type": "select",
+          "required": true,
+          "options": [
+            {
+              "en": "bKash",
+              "bn": "বিকাশ"
+            },
+            {
+              "en": "Nagad",
+              "bn": "নগদ"
+            },
+            {
+              "en": "Rocket",
+              "bn": "রকেট"
+            },
+            {
+              "en": "Bank transfer (IBBL)",
+              "bn": "ব্যাংক ট্রান্সফার (IBBL)"
+            }
+          ]
+        },
+        {
+          "name": "amount",
+          "label": {
+            "en": "Amount (BDT)",
+            "bn": "পরিমাণ (টাকা)"
+          },
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "transaction",
+          "label": {
+            "en": "Transaction ID / last 4 digits",
+            "bn": "ট্রানজেকশন আইডি / শেষ ৪ সংখ্যা"
+          },
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "cause",
+          "label": {
+            "en": "Support",
+            "bn": "যে কাজে সহায়তা"
+          },
+          "type": "select",
+          "required": false,
+          "options": [
+            {
+              "en": "Where it's needed most",
+              "bn": "যেখানে সবচেয়ে বেশি প্রয়োজন"
+            },
+            {
+              "en": "Climate Change",
+              "bn": "জলবায়ু পরিবর্তন"
+            },
+            {
+              "en": "WASH — Water, Sanitation & Hygiene",
+              "bn": "ওয়াশ — পানি, স্যানিটেশন ও স্বাস্থ্যবিধি"
+            },
+            {
+              "en": "Health",
+              "bn": "স্বাস্থ্য"
+            },
+            {
+              "en": "Education",
+              "bn": "শিক্ষা"
+            },
+            {
+              "en": "Nutrition",
+              "bn": "পুষ্টি"
+            },
+            {
+              "en": "Food Security",
+              "bn": "খাদ্য নিরাপত্তা"
+            },
+            {
+              "en": "Environment",
+              "bn": "পরিবেশ"
+            },
+            {
+              "en": "Agriculture",
+              "bn": "কৃষি"
+            },
+            {
+              "en": "Renewable Energy",
+              "bn": "নবায়নযোগ্য জ্বালানি"
+            },
+            {
+              "en": "Disaster Risk Reduction (DRR)",
+              "bn": "দুর্যোগ ঝুঁকি হ্রাস (ডিআরআর)"
+            },
+            {
+              "en": "Coastal Resilience & Community Development",
+              "bn": "উপকূলীয় সহনশীলতা ও কমিউনিটি উন্নয়ন"
+            }
+          ]
+        },
+        {
+          "name": "message",
+          "label": {
+            "en": "Message (optional)",
+            "bn": "বার্তা (ঐচ্ছিক)"
+          },
+          "type": "textarea",
+          "required": false
+        }
+      ]
+    }
+  },
+  "otherWays": {
+    "title": {
+      "en": "Prefer to give time?",
+      "bn": "সময় দিয়ে পাশে থাকতে চান?"
+    },
+    "text": {
+      "en": "Volunteer or partner with us.",
+      "bn": "স্বেচ্ছাসেবক বা অংশীদার হোন।"
+    },
+    "button": {
+      "en": "Contact us",
+      "bn": "যোগাযোগ করুন"
+    },
+    "href": "/contact"
+  }
+}

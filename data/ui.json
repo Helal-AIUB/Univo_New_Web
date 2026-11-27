@@ -1,0 +1,40 @@
+{
+  "_readme": "Small interface words used across the site (buttons, labels, messages). Every entry has English and Bangla.",
+  "menu": { "en": "Menu", "bn": "মেনু" },
+  "close": { "en": "Close", "bn": "বন্ধ করুন" },
+  "languageButton": { "en": "বাংলা", "bn": "EN" },
+  "languageLabel": { "en": "বাংলায় দেখুন", "bn": "View in English" },
+  "skip": { "en": "Skip to content", "bn": "মূল অংশে যান" },
+  "readMore": { "en": "Read more", "bn": "আরও পড়ুন" },
+  "allRights": { "en": "All rights reserved.", "bn": "সর্বস্বত্ব সংরক্ষিত।" },
+  "registered": { "en": "Registered youth organisation", "bn": "নিবন্ধিত যুব সংগঠন" },
+  "backToTop": { "en": "Back to top", "bn": "উপরে যান" },
+  "sending": { "en": "Sending…", "bn": "পাঠানো হচ্ছে…" },
+  "required": { "en": "This field is required.", "bn": "এই ঘরটি পূরণ করুন।" },
+  "invalidEmail": { "en": "Please enter a valid email.", "bn": "সঠিক ইমেইল লিখুন।" },
+  "notConnected": {
+    "en": "Looks good! This form isn't connected yet — add a Formspree endpoint in data/site.json.",
+    "bn": "ঠিক আছে! তবে ফর্মটি এখনো যুক্ত হয়নি — data/site.json এ Formspree endpoint যোগ করুন।"
+  },
+  "error": {
+    "en": "Something went wrong. Please try again or message us on Facebook.",
+    "bn": "কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন অথবা ফেসবুকে মেসেজ দিন।"
+  },
+  "all": { "en": "All", "bn": "সব" },
+  "past": { "en": "Past", "bn": "সম্পন্ন" },
+  "upcoming": { "en": "Upcoming", "bn": "আসন্ন" },
+  "copy": { "en": "Copy", "bn": "কপি" },
+  "copied": { "en": "Copied!", "bn": "কপি হয়েছে!" },
+  "openPhoto": { "en": "Open photo", "bn": "ছবি খুলুন" },
+  "previous": { "en": "Previous photo", "bn": "আগের ছবি" },
+  "next": { "en": "Next photo", "bn": "পরের ছবি" },
+  "filterPhotos": { "en": "Filter photos", "bn": "ছবি বাছাই" },
+  "filterCampaigns": { "en": "Filter campaigns", "bn": "ক্যাম্পেইন বাছাই" },
+  "portraitOf": { "en": "Portrait of", "bn": "প্রতিকৃতি:" },
+  "on": { "en": "on", "bn": "—" },
+  "scroll": { "en": "Scroll", "bn": "নিচে দেখুন" },
+  "call": { "en": "Call us", "bn": "কল করুন" },
+  "explore": { "en": "Explore", "bn": "ঘুরে দেখুন" },
+  "share": { "en": "Share", "bn": "শেয়ার" },
+  "linkCopied": { "en": "Link copied!", "bn": "লিংক কপি হয়েছে!" }
+}
